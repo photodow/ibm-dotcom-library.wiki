@@ -1,7 +1,5 @@
 The lightbox (media viewer) brings to focus a piece of content by enlarging and overlaying over a darkened background. and darkening the background 
 
-***
-
 <table>
  <tbody align="left">
   <tr>
