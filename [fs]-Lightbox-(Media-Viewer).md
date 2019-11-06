@@ -1,4 +1,4 @@
-The lightbox (media viewer) brings to focus a piece of content by enlarging and overlaying over a darkened background. and darkening the background.
+The lightbox (media viewer) opens up a piece/series of content over the current page for a closer detailed look. The background is dimmed to give focus to the content being interacted with. It's great for slideshows and galleries.
 
 <br />
 
