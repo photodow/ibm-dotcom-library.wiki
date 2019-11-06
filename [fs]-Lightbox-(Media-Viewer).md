@@ -18,7 +18,7 @@ The lightbox (media viewer) brings to focus a piece of content by enlarging and 
   </tr>
   <tr>
    <th>Dependencies</th>
-   <td><sup>[1], [2]</sup></td>
+   <td><sup><a href="#1">1</a>, <a href="#2">2</a></sup></td>
   </tr>
  </tbody>
 </table>
