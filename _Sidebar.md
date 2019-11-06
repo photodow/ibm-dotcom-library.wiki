@@ -1,1 +1,1 @@
-[functional specs]()
+[[fa] functional specs](https://github.com/photodow/ibm-dotcom-library/wiki/Functional-specifications)
