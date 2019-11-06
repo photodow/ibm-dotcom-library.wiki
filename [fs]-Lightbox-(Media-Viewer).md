@@ -2,6 +2,10 @@ The lightbox (media viewer) opens up a piece/series of content over the current 
 
 <br />
 
+<table border="0">
+ <tbody border="0" align="left" valign="top">
+  <tr border="0">
+   <td border="0">
 <table>
  <tbody align="left" valign="top">
   <tr>
@@ -26,8 +30,18 @@ The lightbox (media viewer) opens up a piece/series of content over the current 
   </tr>
  </tbody>
 </table>
+   </td>
+   <td border="0" width="100%">
 
-# Rationale
+
+##### Table of contents
+ - [Rationale](#rationale)
+   </td>
+  </tr>
+ </tbody>
+</table>
+
+## Rationale
 
 Ipsum lorem
 
