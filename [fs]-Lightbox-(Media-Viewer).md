@@ -1,9 +1,9 @@
-The lightbox (media viewer) opens up a piece/series of content over the current page for a closer/detailed look. The background is dimmed to give focus to the content being interacted with. It's great for slideshows and galleries.
+The lightbox (media viewer) opens up a piece/series of content over the current page for a closer/detailed look. The background is dimmed to give focus to the content being interacted with. It's great for slideshows and galleries, or anywhere you might not have a whole lot of room to see the piece of content in all its glory.
 
 <br />
 
 <table>
- <tbody align="left">
+ <tbody align="left" valign="top">
   <tr>
    <th>Name</th>
    <td>LightboxMediaViewer</td>
@@ -13,12 +13,16 @@ The lightbox (media viewer) opens up a piece/series of content over the current 
    <td>Component</td>
   </tr>
   <tr>
-   <th>Status</th>
-   <td>In progress ✍️</td>
+   <th>Users</th>
+   <td>IBM Customer (interacting with)<br />IBM Adopter (building with)</td>
   </tr>
   <tr>
    <th>Dependencies</th>
-   <td><sup><a href="#1">1</a>, <a href="#2">2</a></sup></td>
+   <td><a href="#1">1</a>, <a href="#2">2</a></td>
+  </tr>
+  <tr>
+   <th>Status</th>
+   <td>In progress ✍️</td>
   </tr>
  </tbody>
 </table>
