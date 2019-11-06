@@ -36,7 +36,9 @@ placeholder <sup>[1]</sup>
 ***
 
 [1]:#test
+
 <sup>[1]: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Expressive-Modal">[fs] Expressive Modal</a></sup>  
 
 [2]:#asdf
+
 <sup>[2]: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Carousel">[fs] Carousel</a></sup>
