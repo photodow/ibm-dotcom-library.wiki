@@ -29,10 +29,6 @@ Ipsum lorem
 
 ![image](https://user-images.githubusercontent.com/3793636/68341742-b4738300-00ae-11ea-94b5-82508519c3da.png)
 
-
-
-placeholder <sup>[1]</sup>
-
 ***
 
 <sup><a name="1">1</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Expressive-Modal">[fs] Expressive Modal</a></sup>
