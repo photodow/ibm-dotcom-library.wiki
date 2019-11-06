@@ -6,7 +6,7 @@ The lightbox (media viewer) brings to focus a piece of content by enlarging and 
  <tbody align="left">
   <tr>
    <th>Name</th>
-   <td>MediaViewer</td>
+   <td>LightboxMediaViewer</td>
   </tr>
   <tr>
    <th>Type</th>
