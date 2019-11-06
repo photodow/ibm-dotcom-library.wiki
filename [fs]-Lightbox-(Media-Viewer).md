@@ -14,7 +14,7 @@ The lightbox (media viewer) brings to focus a piece of content by enlarging and 
   </tr>
   <tr>
    <th>Status</th>
-   <td>draft</td>
+   <td>In progress ✍️</td>
   </tr>
   <tr>
    <th>Dependencies</th>
@@ -22,6 +22,12 @@ The lightbox (media viewer) brings to focus a piece of content by enlarging and 
   </tr>
  </tbody>
 </table>
+
+# Rationale
+
+Ipsum lorem
+
+![image](https://user-images.githubusercontent.com/3793636/68341742-b4738300-00ae-11ea-94b5-82508519c3da.png)
 
 
 
