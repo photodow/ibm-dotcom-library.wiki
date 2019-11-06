@@ -1,2 +1,6 @@
-### [Functional specs](https://github.com/photodow/ibm-dotcom-library/wiki/Functional-specifications)
- - [[fa] ExpressiveModal](https://github.com/photodow/ibm-dotcom-library/wiki/Expressive-Modal)
+## [Navigation](https://github.com/photodow/ibm-dotcom-library/wiki)
+<details><summary>[fa] Functional specs</summary>
+<p>
+   - <a href="https://github.com/photodow/ibm-dotcom-library/wiki/Expressive-Modal">[fa] ExpressiveModal</a>
+</p>
+</details>
