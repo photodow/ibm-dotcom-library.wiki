@@ -1,4 +1,6 @@
-The lightbox (media viewer) brings to focus a piece of content by enlarging and overlaying over a darkened background. and darkening the background 
+The lightbox (media viewer) brings to focus a piece of content by enlarging and overlaying over a darkened background. and darkening the background.
+
+<br />
 
 <table>
  <tbody align="left">
