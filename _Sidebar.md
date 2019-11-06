@@ -4,7 +4,7 @@
   <br />
   <ul style="margin-top: 20px">
     <li><a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Expressive-Modal">[fs] Expressive Modal</a></li>
-    <li><a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Lightbox-(Image-Viewer)">[fs] Lightbox (Image Viewer)</a></li>
+    <li><a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Lightbox-(Image-Viewer)">`[fs]` Lightbox (Image Viewer)</a></li>
   </ul>
 
 ***
