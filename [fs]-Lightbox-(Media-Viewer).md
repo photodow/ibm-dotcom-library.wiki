@@ -9,6 +9,10 @@ The lightbox (media viewer) brings to focus a piece of content by enlarging and 
    <td>MediaViewer</td>
   </tr>
   <tr>
+   <th>Type</th>
+   <td>Component</td>
+  </tr>
+  <tr>
    <th>Status</th>
    <td>In progress ✍️</td>
   </tr>
