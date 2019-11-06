@@ -18,7 +18,7 @@ The lightbox (media viewer) brings to focus a piece of content by enlarging and 
   </tr>
   <tr>
    <th>Dependencies</th>
-   <td><sup><a href="#one">1</a>, <a href="#two">2</a></sup></td>
+   <td><sup><a href="#1">1</a>, <a href="#2">2</a></sup></td>
   </tr>
  </tbody>
 </table>
@@ -35,6 +35,6 @@ placeholder <sup>[1]</sup>
 
 ***
 
-<sup><a name="one">1</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Expressive-Modal">[fs] Expressive Modal</a></sup>
+<sup><a name="1">1</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Expressive-Modal">[fs] Expressive Modal</a></sup>
 
-<sup><a name="two">2</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Carousel">[fs] Carousel</a></sup>
+<sup><a name="2">2</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Carousel">[fs] Carousel</a></sup>
