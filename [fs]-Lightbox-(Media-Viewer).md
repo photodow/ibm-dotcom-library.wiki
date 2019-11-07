@@ -35,7 +35,8 @@ The lightbox (media viewer) opens up a piece/series of content over the current 
  </tbody>
 </table>
 
-<br /> <br />
+<br />
+
 ## Rationale
 
 Ipsum lorem
