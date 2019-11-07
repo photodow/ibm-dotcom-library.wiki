@@ -32,10 +32,10 @@ The media viewer opens up a piece/series of content over the current page for a 
 ![image](https://user-images.githubusercontent.com/3793636/68343998-b0962f80-00b3-11ea-89f7-903948511d48.png)
 
 
- a. [Modal](#modal)
- b.  [Exhibit](#exhibit)
-    - [Exhibit item](#exhibit-item)
-    - [Exhibit details](#exhibit-details)
+ - [Modal](#modal)
+ -  [Exhibit](#exhibit)
+     - [Exhibit item](#exhibit-item)
+     - [Exhibit details](#exhibit-details)
  - [Content](#content)
  - [Carousel](#carousel)
  - [Film strip](#film-strip)
