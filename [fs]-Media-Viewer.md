@@ -4,11 +4,12 @@
 ##### Table of contents
  - [Overview](#overview)
  - [Modal](#modal)
- - [Display](#display)
-    - [Display item](#display-item)
-    - [Display content](#display-content)
+ - [Exhibit](#exhibit)
+    - [Exhibit item](#exhibit-item)
+    - [Exhibit details](#exhibit-details)
  - [Content](#content)
  - [Carousel](#carousel)
+ - [Film strip](#film-strip)
 
 <br />
 
@@ -54,21 +55,34 @@ The media viewer opens up a piece/series of content over the current page for a 
 
 See functional specs for expressive modal <sup>[[1](#1)]</sup>
 
-## Display
+## Exhibit
 
 asdf
 
-## Content
+
+### Exhibit item
 
 asdf
+
+
+### Exhibit details
+
+| Name  |
+
+> Question: Are there different types of content? (e.g. table instead of 
+> Question: Are there CTAs? (e.g. to maybe download a document like a PDF)
 
 ## Carousel
 
-![image](https://user-images.githubusercontent.com/3793636/68405217-4d54dd80-0145-11ea-818a-f88b903ce107.png)
+![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
 
 See functional specs for carousel <sup>[[2](#2)]</sup>
 
 > Question: Will the progress indicator be apart of the carousel component, or part of the media viewer?
+
+## Film strip
+
+![image](https://user-images.githubusercontent.com/3793636/68413805-995b4e80-0154-11ea-80f0-bc946baaf6c4.png)
 
 ***
 
