@@ -4,6 +4,10 @@
 ##### Table of contents
  - [Overview](#overview)
  - [Rationale](#rationale)
+ - [Modal](#modal)
+ - [Display](#display)
+ - [Content](#content)
+ - [Carousel](#image)
 <br /> <br />
 ## Overview
 The lightbox (media viewer) opens up a piece/series of content over the current page for a closer/detailed look. The background is dimmed to give focus to the content being interacted with. It's great for slideshows and galleries, or anywhere you might not have a whole lot of room to see the piece of content in all its glory.
@@ -37,11 +41,29 @@ The lightbox (media viewer) opens up a piece/series of content over the current 
 
 <br />
 
-## Rationale
-
-Ipsum lorem
-
 ![image](https://user-images.githubusercontent.com/3793636/68343998-b0962f80-00b3-11ea-89f7-903948511d48.png)
+
+<br />
+
+## Modal
+
+<img src="https://user-images.githubusercontent.com/3793636/68403497-a3745180-0142-11ea-9313-dd7cd2cf165a.png" />
+
+See functional specs for expressive modal <sup>[[1](#1)]</sup>
+
+
+
+## Display
+
+asdf
+
+## Content
+
+asdf
+
+## Carousel
+
+asdf
 
 
 ***
