@@ -47,11 +47,9 @@ The lightbox (media viewer) opens up a piece/series of content over the current 
 
 ## Modal
 
-<img src="https://user-images.githubusercontent.com/3793636/68403497-a3745180-0142-11ea-9313-dd7cd2cf165a.png" />
+![image](https://user-images.githubusercontent.com/3793636/68403497-a3745180-0142-11ea-9313-dd7cd2cf165a.png)
 
 See functional specs for expressive modal <sup>[[1](#1)]</sup>
-
-
 
 ## Display
 
@@ -63,8 +61,11 @@ asdf
 
 ## Carousel
 
-asdf
+![image](https://user-images.githubusercontent.com/3793636/68405217-4d54dd80-0145-11ea-818a-f88b903ce107.png)
 
+See functional specs for carousel <sup>[[2](#2)]</sup>
+
+> Question: Will the progress indicator be apart of the carousel component, or part of the media viewer?
 
 ***
 
