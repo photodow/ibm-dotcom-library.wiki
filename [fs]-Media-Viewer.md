@@ -3,14 +3,17 @@
 
 ##### Table of contents
  - [Overview](#overview)
- - [Rationale](#rationale)
  - [Modal](#modal)
  - [Display](#display)
+    - [Display item](#display-item)
+    - [Display content](#display-content)
  - [Content](#content)
- - [Carousel](#image)
-<br /> <br />
+ - [Carousel](#carousel)
+
+<br />
+
 ## Overview
-The lightbox (media viewer) opens up a piece/series of content over the current page for a closer/detailed look. The background is dimmed to give focus to the content being interacted with. It's great for slideshows and galleries, or anywhere you might not have a whole lot of room to see the piece of content in all its glory.
+The media viewer opens up a piece/series of content over the current page for a closer/detailed look. The background is dimmed to give focus to the content being interacted with. It's great for slideshows and galleries, or anywhere you might not have a whole lot of room to see the piece of content in all its glory.
 
 <br />
 
@@ -18,7 +21,7 @@ The lightbox (media viewer) opens up a piece/series of content over the current 
  <tbody align="left" valign="top">
   <tr>
    <th>Name</th>
-   <td>LightboxMediaViewer</td>
+   <td>MediaViewer</td>
   </tr>
   <tr>
    <th>Type</th>
