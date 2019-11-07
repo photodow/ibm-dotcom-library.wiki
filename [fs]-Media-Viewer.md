@@ -1,19 +1,3 @@
-
-
-
-##### Table of contents
- - [Overview](#overview)
- - [Modal](#modal)
- - [Exhibit](#exhibit)
-    - [Exhibit item](#exhibit-item)
-    - [Exhibit details](#exhibit-details)
- - [Content](#content)
- - [Carousel](#carousel)
- - [Film strip](#film-strip)
-
-<br />
-
-## Overview
 The media viewer opens up a piece/series of content over the current page for a closer/detailed look. The background is dimmed to give focus to the content being interacted with. It's great for slideshows and galleries, or anywhere you might not have a whole lot of room to see the piece of content in all its glory.
 
 <br />
@@ -47,6 +31,15 @@ The media viewer opens up a piece/series of content over the current page for a 
 
 ![image](https://user-images.githubusercontent.com/3793636/68343998-b0962f80-00b3-11ea-89f7-903948511d48.png)
 
+
+ a. [Modal](#modal)
+ b.  [Exhibit](#exhibit)
+    - [Exhibit item](#exhibit-item)
+    - [Exhibit details](#exhibit-details)
+ - [Content](#content)
+ - [Carousel](#carousel)
+ - [Film strip](#film-strip)
+
 <br />
 
 ## Modal
@@ -56,6 +49,8 @@ The media viewer opens up a piece/series of content over the current page for a 
 See functional specs for expressive modal <sup>[[1](#1)]</sup>
 
 ## Exhibit
+
+![image](https://user-images.githubusercontent.com/3793636/68414138-36b68280-0155-11ea-94be-85de8b3e5166.png)
 
 asdf
 
