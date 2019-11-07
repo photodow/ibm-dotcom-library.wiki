@@ -2,11 +2,10 @@
 
 
 ##### Table of contents
+ - [Overview](#overview)
  - [Rationale](#rationale)
-
-<br />
-
-#### Overview
+<br /> <br />
+## Overview
 The lightbox (media viewer) opens up a piece/series of content over the current page for a closer/detailed look. The background is dimmed to give focus to the content being interacted with. It's great for slideshows and galleries, or anywhere you might not have a whole lot of room to see the piece of content in all its glory.
 
 <br />
@@ -36,6 +35,7 @@ The lightbox (media viewer) opens up a piece/series of content over the current 
  </tbody>
 </table>
 
+<br /> <br />
 ## Rationale
 
 Ipsum lorem
