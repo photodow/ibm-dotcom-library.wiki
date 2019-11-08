@@ -106,15 +106,15 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in slides of
 
 | key | condition         | description          |
 |:--- |:----------------- |:-------------------- |
-| 4.1 | `slides <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
-| 4.1 | `slides >= 2` | renders component    |
+| 3 | `slides <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
+| 3 | `slides >= 2` | renders component    |
 
 ##### Events
 
 | key | event        | description                 |
 |:--- |:------------ |:--------------------------- |
-| 4.2 | `onBack` | Updates Viewer <sup>[[2](#2-viewer)]</sup> to previous piece of content |
-| 4.2 | `onNext`     | Updates Viewer <sup>[[2](#2-viewer)]</sup> to next content in line  |
+| 3 | `onBack` | Updates Viewer <sup>[[2](#2-viewer)]</sup> to previous piece of content |
+| 3 | `onNext`     | Updates Viewer <sup>[[2](#2-viewer)]</sup> to next content in line  |
 
 ##### React / Data example
 
