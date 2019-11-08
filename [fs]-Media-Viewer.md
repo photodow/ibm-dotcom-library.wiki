@@ -92,7 +92,7 @@ asdf
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
 
-The carousel allows the media viewer to pass in thumbnails for the user to loop through and select one. The media viewer will display (6) sections at one time. See the prototype <sup>[[f4](f4)] built to demonstrate how this should function.
+The carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections of content for the user to loop through. The media viewer will display (6 at most) sections with a button and an `onClick` event attached. See the prototype <sup>[[f4](f4)] built to demonstrate how this should function.
 
 See functional specs for carousel <sup>[[f2](#f2)]</sup>
 
