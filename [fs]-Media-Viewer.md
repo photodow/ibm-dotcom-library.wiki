@@ -101,6 +101,8 @@ asdf
 
 The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections of content for the user to loop through. The media viewer will display (6 at most) sections with a button and an `onClick` event attached. See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
 
+See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
+
 > 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
 
 > ❓Will the progress indicator be apart of the Carousel component, or part of the media viewer?
@@ -114,10 +116,7 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections 
 ## 4 Thumbnails
 <img src="https://user-images.githubusercontent.com/3793636/68502495-1e626880-0226-11ea-829a-61328ec19e6e.png" width="700px" />
 
-The Thumbnails <sup>[[4](#4-thumbnails)]</sup> passes in an array of buttons to the Carousel <sup>[[f2](#f2)]</sup> component. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the Thumbnails <sup>[[4](#4-thumbnails)]</sup> will change. Each button should have an event attached that will change the state of the Thumbnail <sup>[[4](#4-thumbnails)]</sup>, and the content within the Exhibition <sup>[[2](#2-exhibition)]</sup>. There must be two or more buttons present to render.
-
-It will display (6 at most) sections with a button that has an `onClick` event attached. See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
-
+The Thumbnails <sup>[[4](#4-thumbnails)]</sup> passes in an array of buttons to the Carousel <sup>[[f2](#f2)]</sup> component. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the Thumbnails <sup>[[4](#4-thumbnails)]</sup> will change. Each button should have an event attached that will change the state of the Thumbnail <sup>[[4](#4-thumbnails)]</sup>, and the content within the Exhibit <sup>[[2](#2-exhibit)]</sup>. There must be two or more buttons present to render.
 
 #### 4.1 Thumbnail List
 The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnails <sup>[[4.2](#42-thumbnail)]</sup>, and Active Thumbnails <sup>[[4.3](#43-active-thumbnail)]</sup>
