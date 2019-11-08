@@ -100,23 +100,7 @@ asdf
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
 
-The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections of content for the user to loop through.
-
-##### Data
-
-| key | example         | description          |
-|:--- |:----------------- |:-------------------- |
-| 4.1 |```jsx
-[
- <Thumbnail {...thumbnailProps1} />,
- <Thumbnail {...thumbnailProps2} />,
- <Thumbnail {...thumbnailProps3} />,
- <Thumbnail {...thumbnailProps4} />,
- <Thumbnail {...thumbnailProps5} />,
- <Thumbnail {...thumbnailProps6} />
-]
-```| Carousel <sup>[[f2](#f2)]</sup> renders `null` |
-| 4.1 | `thumbnails >= 2` | renders component    |
+The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in slides of content for the user to loop through.
 
 ##### Logic
 
@@ -132,9 +116,20 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections 
 | 4.2 | `onBack` | Updates Viewer <sup>[[2](#2-viewer)]</sup> to previous piece of content |
 | 4.2 | `onNext`     | Updates Viewer <sup>[[2](#2-viewer)]</sup> to next content in line  |
 
-> 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
+##### Data example
 
-> 👀 **See a working prototype <sup>[[f4](#f4)]</sup>**
+```jsx
+<Carousel slides={[
+ <Thumbnail {...props1} />,
+ <Thumbnail {...props2} />,
+ <Thumbnail {...props3} />,
+ <Thumbnail {...props4} />,
+ <Thumbnail {...props5} />,
+ <Thumbnail {...props6} />
+]} />
+```
+
+> 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
 
 <br />
 
@@ -145,7 +140,7 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections 
 ## 4 Thumbnails
 <img src="https://user-images.githubusercontent.com/3793636/68502495-1e626880-0226-11ea-829a-61328ec19e6e.png" width="700px" />
 
-The Thumbnails <sup>[[4](#4-thumbnails)]</sup> passes in an array of buttons to the Carousel <sup>[[f2](#f2)]</sup> component. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the Thumbnails <sup>[[4](#4-thumbnails)]</sup> will change. Each button should have an event attached that will change the state of the Thumbnail <sup>[[4](#4-thumbnails)]</sup>, and the content within the Viewer <sup>[[2](#2-viewer)]</sup>. There must be two or more buttons present to render.
+The Thumbnails <sup>[[4](#4-thumbnails)]</sup> passes in an array of Thumbnail <sup>[[4](#4-thumbnails)]</sup> components to the Carousel <sup>[[f2](#f2)]</sup>. Each button should have an event attached that will change the state of the Thumbnail <sup>[[4](#4-thumbnails)]</sup>, and the content within the Viewer <sup>[[2](#2-viewer)]</sup>. There must be two or more buttons present to render. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the Thumbnails <sup>[[4](#4-thumbnails)]</sup> will change.
 
 #### 4.1 Thumbnail List
 The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnails <sup>[[4.2](#42-thumbnail)]</sup>, and Active Thumbnails <sup>[[4.3](#43-active-thumbnail)]</sup>
@@ -155,8 +150,6 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 |:--- |:----------------- |:-------------------- |
 | 4.1 | `thumbnails <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
 | 4.1 | `thumbnails >= 2` | renders component    |
-
-> ❓Should some (if not all) of this logic be baked into the Carousel <sup>[[f2](#f2)]</sup> work?
 
 > ❓Should the Thumbnails <sup>[[4](#4-thumbnails)]</sup> lazy load its content? Should this be considered for the Carousel <sup>[[f2](#f2)]</sup> work?
 
