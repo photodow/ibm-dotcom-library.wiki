@@ -71,18 +71,9 @@ The expressive modal wraps media viewer's content to be viewed, dims the backgro
 
 asdf
 
-
-<br />
-
-[Back to top](#table-of-contents)
-
 ### [2a] Exhibit item
 
 asdf
-
-<br />
-
-[Back to top](#table-of-contents)
 
 
 ### [2b] Exhibit details
