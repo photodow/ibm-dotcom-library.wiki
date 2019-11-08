@@ -108,35 +108,47 @@ See functional specs for Carousel <sup>[[f2](#f2)]</sup>
 <br />
 
 ## [4] Film strip
-<img src="https://user-images.githubusercontent.com/3793636/68501355-8fece780-0223-11ea-920e-732992f45f3d.png" width="600px" />
+<img src="https://user-images.githubusercontent.com/3793636/68502495-1e626880-0226-11ea-829a-61328ec19e6e.png" width="700px" />
 
 The film strip passes in an array of buttons to the Carousel <sup>[[f2](#f2)]</sup> component. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the film strip will change.
 
 It will display (6 at most) sections with a button that has an `onClick` event attached. See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
 
-#### Events
-| key | name       | event      | description                 |
-|:--- |:---------- |:---------- |:--------------------------- |
-| 1   | thumbnail  | `onClick`  | Changes the exhibit content |
-| 2   | active thumbnail  | `onClick`  | Nothing happens             |
-| 1   | thumbnail  | `onLoad`   |  |
 
-> Question: Should the film strip lazy load the content like image thumbnails?
+#### 1. Thumbnail List
 
-#### States
+#### 2. Thumbnail
+##### States
 | key | visual | name      | state    | description |
 |:--------- |:--------- |:--------- |:-------- |:----------- |
-| 1 | ![image](https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png) | thumbnail | default    | This is the default state of the thumbnail image. |
+| 1 | <img src="https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png" width="130px" /> | thumbnail | default    | This is the default state of the thumbnail image. |
 | 1 | | thumbnail        | `:hover`   |  |
 | 1 | | thumbnail        | `:focus`   |  |
 | 1 | | thumbnail        | `:active`  |  |
 | 1 | | thumbnail        | `:visited` |  |
-||||||
-| 2 |![image](https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png) | active&nbsp;thumbnail | active     | The thumbnail in the exhibit clearly indicates it's the active piece of content. The active state changes when a thumbnail is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item. |
+
+#### 3. Active Thumbnail
+A thumbnail <sup>[[4.2](#2-thumbnail)]</sup>  becomes an active thumbnail when it is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item.
+
+##### States
+| key | visual | name      | state    | description |
+|:--------- |:--------- |:--------- |:-------- |:----------- |
+| 2 | <img src="https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png" width="130px" /> | active&nbsp;thumbnail | active     | The active thumbnail indicates its content is being viewed. |
 | 2 | | active thumbnail | `:hover`   |  |
 | 2 | | active thumbnail | `:focus`   |  |
 | 2 | | active thumbnail | `:active`  |  |
 | 2 | | active thumbnail | `:visited` |  |
+
+
+
+#### Events
+| key | name       | event      | description                 |
+|:--- |:---------- |:---------- |:--------------------------- |
+| 1   | thumbnail  | `onClick`  | Changes the exhibit content |
+| 2   | active thumbnail  | `onClick`  | Nothing happens      |
+| 1   | thumbnail  | `onLoad`   |  |
+
+> Question: Should the film strip lazy load the content like image thumbnails?
 
 #### Count conditions
 | key  | name .         | state    | description |
