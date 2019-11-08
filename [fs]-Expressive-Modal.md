@@ -24,7 +24,7 @@ See [Carbon Modal](https://www.carbondesignsystem.com/components/modal/code)
   </tr>
   <tr>
    <th>Dependencies</th>
-   <td>Carbon Modal <sup>[[f1](#f1)]</sup></td>
+   <td>Carbon Modal <sup>[<a href="#f1">f1</a>]</sup></td>
   </tr>
   <tr>
    <th>Status</th>
