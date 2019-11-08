@@ -53,6 +53,8 @@ The media viewer opens up a piece/series of content over the current page for a 
 
 The expressive modal contains the content to be viewed and launches the experience based on a user's interaction. **See functional specs for expressive modal <sup>[[f1](#f1)]</sup>**.
 
+[Back to top](#table-of-contents)
+
 ## [2] Exhibit
 
 ![image](https://user-images.githubusercontent.com/3793636/68414138-36b68280-0155-11ea-94be-85de8b3e5166.png)
@@ -60,9 +62,13 @@ The expressive modal contains the content to be viewed and launches the experien
 asdf
 
 
+[Back to top](#table-of-contents)
+
 ### [2a] Exhibit item
 
 asdf
+
+[Back to top](#table-of-contents)
 
 
 ### [2b] Exhibit details
@@ -72,6 +78,8 @@ asdf
 > Question: Are there different types of content? (e.g. table instead of 
 > Question: Are there CTAs? (e.g. to maybe download a document like a PDF)
 
+[Back to top](#table-of-contents)
+
 ## [3] Carousel
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
@@ -80,11 +88,15 @@ See functional specs for carousel <sup>[[f2](#f2)]</sup>
 
 > Question: Will the progress indicator be apart of the carousel component, or part of the media viewer?
 
+[Back to top](#table-of-contents)
+
 ## [4] Film strip
 
 ![image](https://user-images.githubusercontent.com/3793636/68413805-995b4e80-0154-11ea-80f0-bc946baaf6c4.png)
 
 See prototype https://codepen.io/photodow/full/jOOxQgd
+
+[Back to top](#table-of-contents)
 
 ***
 
