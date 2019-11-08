@@ -61,6 +61,7 @@ The expressive modal wraps media viewer's content to be viewed, dims the backgro
 
 **See functional specs for expressive modal <sup>[[f1](#f1)]</sup>**
 
+<br />
 [Back to top](#table-of-contents)
 
 ## [2] Exhibit
@@ -70,12 +71,14 @@ The expressive modal wraps media viewer's content to be viewed, dims the backgro
 asdf
 
 
+<br />
 [Back to top](#table-of-contents)
 
 ### [2a] Exhibit item
 
 asdf
 
+<br />
 [Back to top](#table-of-contents)
 
 
@@ -86,6 +89,7 @@ asdf
 > Question: Are there different types of content? (e.g. table instead of 
 > Question: Are there CTAs? (e.g. to maybe download a document like a PDF)
 
+<br />
 [Back to top](#table-of-contents)
 
 ## [3] Carousel
@@ -98,6 +102,7 @@ See functional specs for carousel <sup>[[f2](#f2)]</sup>
 
 > Question: Will the progress indicator be apart of the carousel component, or part of the media viewer?
 
+<br />
 [Back to top](#table-of-contents)
 
 ## [4] Film strip
@@ -132,6 +137,7 @@ The thumbnail's aspect ratio is set by the image provided. It has a `height: 100
 ##### Example
 <img src="https://user-images.githubusercontent.com/3793636/68483697-a5511a00-0201-11ea-82e0-723b4c400c31.png" width="400px" />
 
+<br />
 [Back to top](#table-of-contents)
 
 ***
