@@ -40,12 +40,15 @@ The media viewer opens up a piece/series of content over the current page for a 
 
 ### Table of contents
 
- - [[1] Expressive Modal](#1-expressive-modal)
- - [[2] Exhibit](#2-exhibit)
-     - [[2a] Exhibit item](#2a-exhibit-item)
-     - [[2b] Exhibit details](#2b-exhibit-details)
- - [[3] Carousel](#3-carousel)
- - [[4] Film strip](#4-film-strip)
+ - [1 Expressive Modal](#1-expressive-modal)
+ - [2 Exhibit](#2-exhibit)
+     - [2.2 Exhibit item](#22-exhibit-item)
+     - [2.2 Exhibit details](#22-exhibit-details)
+ - [3 Carousel](#3-carousel)
+ - [4 Thumbnails](#4-thumbnails)
+     - [4.1 Thumbnail list](#41-thumbnail-list)
+     - [4.2 Thumbnail](#42-thumbnail)
+     - [4.3 Active thumbnail](#43-active-thumbnail)
 
 <br />
 
@@ -53,7 +56,7 @@ The media viewer opens up a piece/series of content over the current page for a 
 
 <br />
 
-## [1] Expressive Modal
+## 1 Expressive Modal
 
 ![image](https://user-images.githubusercontent.com/3793636/68403497-a3745180-0142-11ea-9313-dd7cd2cf165a.png)
 
@@ -67,18 +70,18 @@ The Expressive Modal <sup>[[f1](#f1)]</sup> wraps media viewer's content to be v
 
 <br />
 
-## [2] Exhibit
+## 2 Exhibit
 
 ![image](https://user-images.githubusercontent.com/3793636/68414138-36b68280-0155-11ea-94be-85de8b3e5166.png)
 
 asdf
 
-### [2a] Exhibit item
+### 2.1 Exhibit item
 
 asdf
 
 
-### [2b] Exhibit details
+### 2.2 Exhibit details
 
 | Name  |
 
@@ -92,7 +95,7 @@ asdf
 
 <br />
 
-## [3] Carousel
+## 3 Carousel
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
 
@@ -108,7 +111,7 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections 
 
 <br />
 
-## [4] Film strip
+## 4 Thumbnails
 <img src="https://user-images.githubusercontent.com/3793636/68502495-1e626880-0226-11ea-829a-61328ec19e6e.png" width="700px" />
 
 The film strip passes in an array of buttons to the Carousel <sup>[[f2](#f2)]</sup> component. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the film strip will change.
@@ -132,7 +135,7 @@ It will display (6 at most) sections with a button that has an `onClick` event a
 
 | key | event      | description                 |
 |:--- |:---------- |:--------------------------- |
-| 1   | `onClick`  | Changes the exhibit <sup>[[2](#2-exhibit)]</sup> content `AND` changes thumbnail <sup>[[4.2](#42-thumbnail)]</sup> an active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> |
+| 4.2 | `onClick`  | Changes the exhibit <sup>[[2](#2-exhibit)]</sup> content `AND` changes thumbnail <sup>[[4.2](#42-thumbnail)]</sup> an active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> |
 
 #### 4.3 Active Thumbnail
 
