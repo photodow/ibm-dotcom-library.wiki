@@ -79,6 +79,8 @@ See functional specs for carousel <sup>[[2](#2)]</sup>
 
 ![image](https://user-images.githubusercontent.com/3793636/68413805-995b4e80-0154-11ea-80f0-bc946baaf6c4.png)
 
+See prototype https://codepen.io/photodow/full/jOOxQgd
+
 ***
 
 <sup><a name="1">1</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Expressive-Modal">[fs] Expressive Modal</a></sup>
