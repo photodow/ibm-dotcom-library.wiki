@@ -127,7 +127,6 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 | 4.1 | `thumbnails <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
 | 4.1 | `thumbnails >= 2` | renders component   |
 | 4.1 | `thumbnails <= 6` | in view at all time |
-| 4.1 | `thumbnails <= 6` | in view at all time |
 
 > ❓Should some (if not all) of this logic be baked into the Carousel <sup>[[f2](#f2)]</sup> work?
 
