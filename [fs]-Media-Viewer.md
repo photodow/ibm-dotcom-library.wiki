@@ -131,8 +131,6 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 
 > ❓Should some (if not all) of this logic be baked into the Carousel <sup>[[f2](#f2)]</sup> work?
 
-> ❓Should the Thumbnails <sup>[[4](#4-thumbnails)]</sup> lazy load its content? Should this be considered for the Carousel <sup>[[f2](#f2)]</sup> work?
-
 #### 4.2 Thumbnail
 ##### States
 | key | visual | state    | description |
@@ -176,6 +174,16 @@ The Thumbnail's <sup>[[4.2](#42-thumbnail)]</sup><sup>[[4.3](#43-active-thumbnai
 <img src="https://user-images.githubusercontent.com/3793636/68483697-a5511a00-0201-11ea-82e0-723b4c400c31.png" width="400px" />
 
 <br />
+<br />
+
+[Back to top](#table-of-contents)
+
+<br />
+
+## 5 Progress Indicator
+
+> ❓Should the Thumbnails <sup>[[4](#4-thumbnails)]</sup> lazy load its content? Should this be considered for the Carousel <sup>[[f2](#f2)]</sup> work?
+
 <br />
 
 [Back to top](#table-of-contents)
