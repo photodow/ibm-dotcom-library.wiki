@@ -38,4 +38,4 @@ See [Carbon Modal](https://www.carbondesignsystem.com/components/modal/code)
 
 ***
 
-<sup><a name="f1">f1</a>: <a href="https://www.carbondesignsystem.com/components/modal/code">[carbon] Modal</a></sup>
+<sup><a name="f1">f1</a>: <a href="https://www.carbondesignsystem.com/components/modal/code">Carbon Modal</a></sup>
