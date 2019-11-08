@@ -14,7 +14,11 @@ The media viewer opens up a piece/series of content over the current page for a 
   </tr>
   <tr>
    <th>Users</th>
-   <td>IBM Customer (interacting with)<br />IBM Adopter (building with)</td>
+   <td>
+    IBM Customer <sup>(interacting with)</sup>
+    <br />
+    IBM Adopter <sup>(building with)</sup>
+   </td>
   </tr>
   <tr>
    <th>Dependencies</th>
