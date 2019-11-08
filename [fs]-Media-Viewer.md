@@ -92,6 +92,8 @@ asdf
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
 
+The carousel allows the media viewer to pass in thumbnails for the user to loop through and select one.
+
 See functional specs for carousel <sup>[[f2](#f2)]</sup>
 
 > Question: Will the progress indicator be apart of the carousel component, or part of the media viewer?
@@ -102,7 +104,27 @@ See functional specs for carousel <sup>[[f2](#f2)]</sup>
 
 ![image](https://user-images.githubusercontent.com/3793636/68413805-995b4e80-0154-11ea-80f0-bc946baaf6c4.png)
 
+The film strip passes in the data to the carousel component. Based on interactions with the carousel the state of the film strip might change.
+
+#### Events
+| name       | action   | description |
+|:---------- |:-------- |:----------- |
+| [1] thumbnail  | `onClick`  | Changes the exhibit content |
+| [1] thumbnail  | `onLoad`   | Changes the exhibit content |
+
+#### States
+| visual | name      | state    | description |
+|:--------- |:--------- |:-------- |:----------- |
+|![image](https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png) | [1] thumbnail | default    |  |
+|![image](https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png) | [1] thumbnail | active     | The thumbnail in the exhibit clearly indicates it's the active piece of content. The active state changes when a thumbnail is clicked on, or when the carousel progresses to the next item. |
+|| [1]&nbsp;thumbnail | `:hover`     | (TBD) |
+|| [1] thumbnail | `:focus`     | (TBD) |
+|| [1] thumbnail | `:active`    | (TBD) |
+|| [1] thumbnail | `:visited`   | (TBD) |
+
 See prototype https://codepen.io/photodow/full/jOOxQgd
+
+> Question: Should the film strip lazy load the content like image thumbnails?
 
 [Back to top](#table-of-contents)
 
@@ -111,3 +133,5 @@ See prototype https://codepen.io/photodow/full/jOOxQgd
 <sup><a name="f1">f1</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Expressive-Modal">[fs] Expressive Modal</a></sup>
 <br />
 <sup><a name="f2">f2</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Carousel">[fs] Carousel</a></sup>
+<br />
+<sup><a name="f3">f3</a>: <a href="#">Wireframes (Coming soon)</a></sup>
