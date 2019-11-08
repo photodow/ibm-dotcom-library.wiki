@@ -117,6 +117,7 @@ The film strip passes in the data an array of buttons to the carousel <sup>[[f2]
 | key | name       | event      | description                 |
 |:--- |:---------- |:---------- |:--------------------------- |
 | 1   | thumbnail  | `onClick`  | Changes the exhibit content |
+| 2   | thumbnail  | `onClick`  | Nothing happens             |
 | 1   | thumbnail  | `onLoad`   |  |
 
 > Question: Should the film strip lazy load the content like image thumbnails?
