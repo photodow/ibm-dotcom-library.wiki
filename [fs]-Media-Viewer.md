@@ -114,12 +114,23 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections 
 ## 4 Thumbnails
 <img src="https://user-images.githubusercontent.com/3793636/68502495-1e626880-0226-11ea-829a-61328ec19e6e.png" width="700px" />
 
-The film strip passes in an array of buttons to the Carousel <sup>[[f2](#f2)]</sup> component. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the film strip will change.
+The Thumbnails <sup>[[4](#4-thumbnails)]</sup> passes in an array of buttons to the Carousel <sup>[[f2](#f2)]</sup> component. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the Thumbnails <sup>[[4](#4-thumbnails)]</sup> will change. Each button should have an event attached that will change the state of the thumbnail, and the content within the exhibition. There must be two or more buttons to present to render.
 
 It will display (6 at most) sections with a button that has an `onClick` event attached. See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
 
 
 #### 4.1 Thumbnail List
+The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnails <sup>[[4.2](#42-thumbnail)]</sup>, and Active Thumbnails <sup>[[4.3](#43-active-thumbnail)]</sup>
+
+##### Logic
+| key | condition         | description         |
+|:--- |:----------------- |:------------------- |
+| 4.1 | `thumbnails <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
+| 4.1 | `thumbnails >= 2` | renders component   |
+| 4.1 | `thumbnails <= 6` | in view at all time |
+| 4.1 | `thumbnails <= 6` | in view at all time |
+
+> ❓Should some of this logic be baked into the Carousel <sup>[[f2](#f2)]</sup> work?
 
 #### 4.2 Thumbnail
 ##### States
@@ -135,18 +146,18 @@ It will display (6 at most) sections with a button that has an `onClick` event a
 
 | key | event      | description                 |
 |:--- |:---------- |:--------------------------- |
-| 4.2 | `onClick`  | Changes the exhibit <sup>[[2](#2-exhibit)]</sup> content `AND` changes thumbnail <sup>[[4.2](#42-thumbnail)]</sup> an active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> |
+| 4.2 | `onClick`  | Changes the exhibit <sup>[[2](#2-exhibit)]</sup> content `AND` changes thumbnail <sup>[[4.2](#42-thumbnail)]</sup> an active thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> |
 
 #### 4.3 Active Thumbnail
 
-> 🚨The active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> is mostly if not all of part of the Carousel <sup>[[f2](#f2)]</sup> work. We shouldn't even need to pass in any type of events (e.g. `onClick`)
+> 🚨The active thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> is mostly if not all of part of the Carousel <sup>[[f2](#f2)]</sup> work. We shouldn't even need to pass in any type of events (e.g. `onClick`)
 
-A thumbnail <sup>[[4.2](#42-thumbnail)]</sup> becomes an active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> when it is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item.
+A thumbnail <sup>[[4.2](#42-thumbnail)]</sup> becomes an active thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> when it is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item.
 
 ##### States
 | key | visual | state    | description |
 |:--------- |:--------- |:-------- |:----------- |
-| 4.3 | <img src="https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png" width="130px" /> | default     | The active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> indicates its content is being viewed. |
+| 4.3 | <img src="https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png" width="130px" /> | default     | The active thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> indicates its content is being viewed. |
 | 4.3 | | `:hover`   |  |
 | 4.3 | | `:focus`   |  |
 | 4.3 | | `:active`  |  |
@@ -166,7 +177,7 @@ A thumbnail <sup>[[4.2](#42-thumbnail)]</sup> becomes an active thumbnail <sup>[
 | 2   | active thumbnail  | `onClick`  | Nothing happens      |
 | 1   | thumbnail  | `onLoad`   |  |
 
-> ❓Should the film strip lazy load the content like image thumbnails?
+> ❓Should the Thumbnails <sup>[[4](#4-thumbnails)]</sup> lazy load its content? Should this be considered for the Carousel <sup>[[f2](#f2)]</sup> work?
 
 #### Count conditions
 | key  | name .         | state    | description |
