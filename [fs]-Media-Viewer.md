@@ -59,7 +59,7 @@ The media viewer opens up a piece/series of content over the current page for a 
 
 The Expressive Modal <sup>[[f1](#f1)]</sup> wraps media viewer's content to be viewed, dims the background, and ultimately launches the experience based on a user's interaction.
 
-> **See functional specs for Expressive Modal <sup>[[f1](#f1)]</sup>**
+> 👀**See functional specs for Expressive Modal <sup>[[f1](#f1)]</sup>**
 
 <br />
 
@@ -82,7 +82,8 @@ asdf
 
 | Name  |
 
-> ❓Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)  
+> ❓Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)
+
 > ❓Are there CTAs? (e.g. to maybe download a document like a PDF)
 
 <br />
@@ -97,7 +98,7 @@ asdf
 
 The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections of content for the user to loop through. The media viewer will display (6 at most) sections with a button and an `onClick` event attached. See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
 
-See functional specs for Carousel <sup>[[f2](#f2)]</sup>
+> 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
 
 > ❓Will the progress indicator be apart of the Carousel component, or part of the media viewer?
 
@@ -134,9 +135,10 @@ It will display (6 at most) sections with a button that has an `onClick` event a
 | 1   | `onClick`  | Changes the exhibit <sup>[[2](#2-exhibit)]</sup> content `AND` changes thumbnail <sup>[[4.2](#42-thumbnail)]</sup> an active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> |
 
 #### 4.3 Active Thumbnail
-A thumbnail <sup>[[4.2](#42-thumbnail)]</sup> becomes an active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> when it is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item.
 
-> 🚨The active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> is mostly if not all of part of the Carousel <sup>[[f2](#f2)]</sup> work
+> 🚨The active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> is mostly if not all of part of the Carousel <sup>[[f2](#f2)]</sup> work. We shouldn't even need to pass in any type of events (e.g. `onClick`)
+
+A thumbnail <sup>[[4.2](#42-thumbnail)]</sup> becomes an active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> when it is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item.
 
 ##### States
 | key | visual | state    | description |
