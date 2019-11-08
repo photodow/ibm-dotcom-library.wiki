@@ -108,8 +108,7 @@ See functional specs for Carousel <sup>[[f2](#f2)]</sup>
 <br />
 
 ## [4] Film strip
-
-![image](https://user-images.githubusercontent.com/3793636/68482312-e693fa80-01fe-11ea-99d1-24acd265dc16.png)
+<img src="https://user-images.githubusercontent.com/3793636/68501355-8fece780-0223-11ea-920e-732992f45f3d.png" width="600px" />
 
 The film strip passes in an array of buttons to the Carousel <sup>[[f2](#f2)]</sup> component. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the film strip will change.
 
@@ -119,7 +118,7 @@ It will display (6 at most) sections with a button that has an `onClick` event a
 | key | name       | event      | description                 |
 |:--- |:---------- |:---------- |:--------------------------- |
 | 1   | thumbnail  | `onClick`  | Changes the exhibit content |
-| 2   | thumbnail  | `onClick`  | Nothing happens             |
+| 2   | active thumbnail  | `onClick`  | Nothing happens             |
 | 1   | thumbnail  | `onLoad`   |  |
 
 > Question: Should the film strip lazy load the content like image thumbnails?
@@ -128,11 +127,21 @@ It will display (6 at most) sections with a button that has an `onClick` event a
 | key | visual | name      | state    | description |
 |:--------- |:--------- |:--------- |:-------- |:----------- |
 | 1 | ![image](https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png) | thumbnail | default    | This is the default state of the thumbnail image. |
-| 2 |![image](https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png) | thumbnail | active     | The thumbnail in the exhibit clearly indicates it's the active piece of content. The active state changes when a thumbnail is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item. |
-| 1, 2 | | thumbnail | `:hover`     |  |
-| 1, 2 | | thumbnail | `:focus`     |  |
-| 1, 2 | | thumbnail | `:active`    |  |
-| 1, 2 | | thumbnail | `:visited`   |  |
+| 1 | | thumbnail        | `:hover`   |  |
+| 1 | | thumbnail        | `:focus`   |  |
+| 1 | | thumbnail        | `:active`  |  |
+| 1 | | thumbnail        | `:visited` |  |
+||||||
+| 2 |![image](https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png) | active&nbsp;thumbnail | active     | The thumbnail in the exhibit clearly indicates it's the active piece of content. The active state changes when a thumbnail is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item. |
+| 2 | | active thumbnail | `:hover`   |  |
+| 2 | | active thumbnail | `:focus`   |  |
+| 2 | | active thumbnail | `:active`  |  |
+| 2 | | active thumbnail | `:visited` |  |
+
+#### Count conditions
+| key  | name .         | state    | description |
+|:---- |:-------------- |:-------- |:----------- |
+| 3 | thumbnail list | description                 |
 
 #### Aspect ratio
 The thumbnail's aspect ratio is set by the image provided. It has a `height: 100%` of the Carousel's <sup>[[f2](#f2)]</sup> container height, and the aspect ratio of the image sizes it down/up appropriately.
