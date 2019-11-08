@@ -57,9 +57,9 @@ The media viewer opens up a piece/series of content over the current page for a 
 
 ![image](https://user-images.githubusercontent.com/3793636/68403497-a3745180-0142-11ea-9313-dd7cd2cf165a.png)
 
-The expressive modal wraps media viewer's content to be viewed, dims the background, and ultimately launches the experience based on a user's interaction.
+The Expressive Modal <sup>[[f1](#f1)]</sup> wraps media viewer's content to be viewed, dims the background, and ultimately launches the experience based on a user's interaction.
 
-**See functional specs for expressive modal <sup>[[f1](#f1)]</sup>**
+> **See functional specs for Expressive Modal <sup>[[f1](#f1)]</sup>**
 
 <br />
 
@@ -95,11 +95,11 @@ asdf
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
 
-The carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections of content for the user to loop through. The media viewer will display (6 at most) sections with a button and an `onClick` event attached. See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
+The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections of content for the user to loop through. The media viewer will display (6 at most) sections with a button and an `onClick` event attached. See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
 
-See functional specs for carousel <sup>[[f2](#f2)]</sup>
+See functional specs for Carousel <sup>[[f2](#f2)]</sup>
 
-> Question: Will the progress indicator be apart of the carousel component, or part of the media viewer?
+> Question: Will the progress indicator be apart of the Carousel component, or part of the media viewer?
 
 <br />
 
@@ -111,7 +111,9 @@ See functional specs for carousel <sup>[[f2](#f2)]</sup>
 
 ![image](https://user-images.githubusercontent.com/3793636/68482312-e693fa80-01fe-11ea-99d1-24acd265dc16.png)
 
-The film strip passes in the data an array of buttons to the carousel <sup>[[f2](#f2)]</sup> component. Based on interactions with the carousel <sup>[[f2](#f2)]</sup> the state of the film strip will change.
+The film strip passes in an array of buttons to the Carousel <sup>[[f2](#f2)]</sup> component. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the film strip will change.
+
+It will display (6 at most) sections with a button that has an `onClick` event attached. See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
 
 #### Events
 | key | name       | event      | description                 |
@@ -126,16 +128,16 @@ The film strip passes in the data an array of buttons to the carousel <sup>[[f2]
 | key | visual | name      | state    | description |
 |:--------- |:--------- |:--------- |:-------- |:----------- |
 | 1 | ![image](https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png) | thumbnail | default    | This is the default state of the thumbnail image. |
-| 2 |![image](https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png) | thumbnail | active     | The thumbnail in the exhibit clearly indicates it's the active piece of content. The active state changes when a thumbnail is clicked on, or when the carousel <sup>[[f2](#f2)]</sup> progresses to the next item. |
+| 2 |![image](https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png) | thumbnail | active     | The thumbnail in the exhibit clearly indicates it's the active piece of content. The active state changes when a thumbnail is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item. |
 | 1, 2 | | thumbnail | `:hover`     |  |
 | 1, 2 | | thumbnail | `:focus`     |  |
 | 1, 2 | | thumbnail | `:active`    |  |
 | 1, 2 | | thumbnail | `:visited`   |  |
 
 #### Aspect ratio
-The thumbnail's aspect ratio is set by the image provided. It has a `height: 100%` of the carousel's <sup>[[f2](#f2)]</sup> container height, and the aspect ratio of the image sizes it down appropriately.
+The thumbnail's aspect ratio is set by the image provided. It has a `height: 100%` of the Carousel's <sup>[[f2](#f2)]</sup> container height, and the aspect ratio of the image sizes it down appropriately.
 
-> Question: Is this part of the carousel definition?
+> Question: Is this part of the Carousel definition?
 
 ##### Example
 <img src="https://user-images.githubusercontent.com/3793636/68483697-a5511a00-0201-11ea-82e0-723b4c400c31.png" width="400px" />
