@@ -129,7 +129,7 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 | 4.1 | `thumbnails <= 6` | in view at all time |
 | 4.1 | `thumbnails <= 6` | in view at all time |
 
-> ❓Should some of this logic be baked into the Carousel <sup>[[f2](#f2)]</sup> work?
+> ❓Should some (if not all) of this logic be baked into the Carousel <sup>[[f2](#f2)]</sup> work?
 
 > ❓Should the Thumbnails <sup>[[4](#4-thumbnails)]</sup> lazy load its content? Should this be considered for the Carousel <sup>[[f2](#f2)]</sup> work?
 
