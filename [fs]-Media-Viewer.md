@@ -82,8 +82,8 @@ asdf
 
 | Name  |
 
-> ⁉️ Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)  
-> ⁉️ Are there CTAs? (e.g. to maybe download a document like a PDF)
+> ❓Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)  
+> ❓Are there CTAs? (e.g. to maybe download a document like a PDF)
 
 <br />
 
@@ -99,7 +99,7 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections 
 
 See functional specs for Carousel <sup>[[f2](#f2)]</sup>
 
-> ⁉️ Will the progress indicator be apart of the Carousel component, or part of the media viewer?
+> ❓Will the progress indicator be apart of the Carousel component, or part of the media viewer?
 
 <br />
 
@@ -161,7 +161,7 @@ A thumbnail <sup>[[4.2](#42-thumbnail)]</sup> becomes an active thumbnail <sup>[
 | 2   | active thumbnail  | `onClick`  | Nothing happens      |
 | 1   | thumbnail  | `onLoad`   |  |
 
-> ⁉️ Should the film strip lazy load the content like image thumbnails?
+> ❓Should the film strip lazy load the content like image thumbnails?
 
 #### Count conditions
 | key  | name .         | state    | description |
