@@ -1,6 +1,6 @@
 [Coming soon]
 
-[Carbon Modal](https://www.carbondesignsystem.com/components/modal/code)
+See [Carbon Modal](https://www.carbondesignsystem.com/components/modal/code)
 
 <br />
 
@@ -24,7 +24,7 @@
   </tr>
   <tr>
    <th>Dependencies</th>
-   <td>Carbon Modal <sup>[[]()]</sup></td>
+   <td>Carbon Modal <sup>[[f1](#f1)]</sup></td>
   </tr>
   <tr>
    <th>Status</th>
@@ -35,3 +35,7 @@
   </tr>
  </tbody>
 </table><br />
+
+***
+
+<sup><a name="f1">f1</a>: <a href="https://www.carbondesignsystem.com/components/modal/code">[carbon] Modal</a></sup>
