@@ -65,6 +65,8 @@ The expressive modal wraps media viewer's content to be viewed, dims the backgro
 
 [Back to top](#table-of-contents)
 
+<br />
+
 ## [2] Exhibit
 
 ![image](https://user-images.githubusercontent.com/3793636/68414138-36b68280-0155-11ea-94be-85de8b3e5166.png)
@@ -87,6 +89,8 @@ asdf
 
 [Back to top](#table-of-contents)
 
+<br />
+
 ## [3] Carousel
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
@@ -101,6 +105,8 @@ See functional specs for carousel <sup>[[f2](#f2)]</sup>
 
 [Back to top](#table-of-contents)
 
+<br />
+
 ## [4] Film strip
 
 ![image](https://user-images.githubusercontent.com/3793636/68482312-e693fa80-01fe-11ea-99d1-24acd265dc16.png)
@@ -108,22 +114,22 @@ See functional specs for carousel <sup>[[f2](#f2)]</sup>
 The film strip passes in the data an array of buttons to the carousel <sup>[[f2](#f2)]</sup> component. Based on interactions with the carousel <sup>[[f2](#f2)]</sup> the state of the film strip will change.
 
 #### Events
-| name           | action     | description                 |
-|:-------------- |:---------- |:--------------------------- |
-| [1] thumbnail  | `onClick`  | Changes the exhibit content |
-| [1] thumbnail  | `onLoad`   |  |
+| key | name       | event      | description                 |
+|:--- |:---------- |:---------- |:--------------------------- |
+| 1   | thumbnail  | `onClick`  | Changes the exhibit content |
+| 1   | thumbnail  | `onLoad`   |  |
 
 > Question: Should the film strip lazy load the content like image thumbnails?
 
 #### States
-| visual | name      | state    | description |
-|:--------- |:--------- |:-------- |:----------- |
-|![image](https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png) | [1]&nbsp;thumbnail | default    | This is the default state of the thumbnail image. |
-|![image](https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png) | [2] thumbnail | active     | The thumbnail in the exhibit clearly indicates it's the active piece of content. The active state changes when a thumbnail is clicked on, or when the carousel <sup>[[f2](#f2)]</sup> progresses to the next item. |
-|| [1,2]&nbsp;thumbnail | `:hover`     |  |
-|| [1,2] thumbnail | `:focus`     |  |
-|| [1,2] thumbnail | `:active`    |  |
-|| [1,2] thumbnail | `:visited`   |  |
+| key | visual | name      | state    | description |
+|:--------- |:--------- |:--------- |:-------- |:----------- |
+| 1 | ![image](https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png) | thumbnail | default    | This is the default state of the thumbnail image. |
+| 2 |![image](https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png) | thumbnail | active     | The thumbnail in the exhibit clearly indicates it's the active piece of content. The active state changes when a thumbnail is clicked on, or when the carousel <sup>[[f2](#f2)]</sup> progresses to the next item. |
+| 1, 2 | | thumbnail | `:hover`     |  |
+| 1, 2 | | thumbnail | `:focus`     |  |
+| 1, 2 | | thumbnail | `:active`    |  |
+| 1, 2 | | thumbnail | `:visited`   |  |
 
 #### Aspect ratio
 The thumbnail's aspect ratio is set by the image provided. It has a `height: 100%` of the carousel's <sup>[[f2](#f2)]</sup> container height, and the aspect ratio of the image sizes it down appropriately.
@@ -134,8 +140,11 @@ The thumbnail's aspect ratio is set by the image provided. It has a `height: 100
 <img src="https://user-images.githubusercontent.com/3793636/68483697-a5511a00-0201-11ea-82e0-723b4c400c31.png" width="400px" />
 
 <br />
+<br />
 
 [Back to top](#table-of-contents)
+
+<br />
 
 ***
 
