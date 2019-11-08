@@ -92,7 +92,7 @@ asdf
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
 
-The carousel allows the media viewer to pass in thumbnails for the user to loop through and select one. The media viewer will display (6) sections at one time. See a prototype of how this should function: https://codepen.io/photodow/full/jOOxQgd
+The carousel allows the media viewer to pass in thumbnails for the user to loop through and select one. The media viewer will display (6) sections at one time. See the prototype <sup>[[f4](f4)] built to demonstrate how this should function.
 
 See functional specs for carousel <sup>[[f2](#f2)]</sup>
 
@@ -141,3 +141,5 @@ The thumbnail's aspect ratio is set by the image provided. It has a `height: 100
 <sup><a name="f2">f2</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Carousel">[fs] Carousel</a></sup>
 <br />
 <sup><a name="f3">f3</a>: <a href="#">Wireframes (Coming soon)</a></sup>
+<br />
+<sup><a name="f4">f4</a>: <a href="https://codepen.io/photodow/full/jOOxQgd">Carousel prototype</a></sup>
