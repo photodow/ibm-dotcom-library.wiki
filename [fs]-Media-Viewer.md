@@ -102,11 +102,8 @@ asdf
 
 The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections of content for the user to loop through. The media viewer will display (6 at most) sections with a button and an `onClick` event attached. See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
 
-See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
-
 > 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
-
-> ❓Will the progress indicator be apart of the Carousel component, or part of the media viewer?
+> 👀 **See a working prototype <sup>[[f4](f4)]</sup>**
 
 <br />
 
@@ -130,6 +127,8 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 | 4.1 | `thumbnails <= 6` | in view at all time |
 
 > ❓Should some (if not all) of this logic be baked into the Carousel <sup>[[f2](#f2)]</sup> work?
+
+> ❓Should the Thumbnails <sup>[[4](#4-thumbnails)]</sup> lazy load its content? Should this be considered for the Carousel <sup>[[f2](#f2)]</sup> work?
 
 #### 4.2 Thumbnail
 ##### States
@@ -182,7 +181,7 @@ The Thumbnail's <sup>[[4.2](#42-thumbnail)]</sup><sup>[[4.3](#43-active-thumbnai
 
 ## 5 Progress Indicator
 
-> ❓Should the Thumbnails <sup>[[4](#4-thumbnails)]</sup> lazy load its content? Should this be considered for the Carousel <sup>[[f2](#f2)]</sup> work?
+> ❓Will the progress indicator be apart of the Carousel component, or part of the media viewer?
 
 <br />
 
