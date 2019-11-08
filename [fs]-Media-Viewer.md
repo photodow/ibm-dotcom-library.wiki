@@ -106,8 +106,8 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in slides of
 
 | key | condition         | description          |
 |:--- |:----------------- |:-------------------- |
-| 4.1 | `thumbnails <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
-| 4.1 | `thumbnails >= 2` | renders component    |
+| 4.1 | `slides <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
+| 4.1 | `slides >= 2` | renders component    |
 
 ##### Events
 
@@ -116,17 +116,21 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in slides of
 | 4.2 | `onBack` | Updates Viewer <sup>[[2](#2-viewer)]</sup> to previous piece of content |
 | 4.2 | `onNext`     | Updates Viewer <sup>[[2](#2-viewer)]</sup> to next content in line  |
 
-##### Data example
+##### React / Data example
 
 ```jsx
-<Carousel slides={[
- <Thumbnail {...props1} />,
- <Thumbnail {...props2} />,
- <Thumbnail {...props3} />,
- <Thumbnail {...props4} />,
- <Thumbnail {...props5} />,
- <Thumbnail {...props6} />
-]} />
+<Carousel
+  onBack={previousViewer}
+  slides={[
+    <Thumbnail {...props1} />,
+    <Thumbnail {...props2} />,
+    <Thumbnail {...props3} />,
+    <Thumbnail {...props4} />,
+    <Thumbnail {...props5} />,
+    <Thumbnail {...props6} />
+  ]}
+  onNext={nextViewer} 
+/>
 ```
 
 > 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
