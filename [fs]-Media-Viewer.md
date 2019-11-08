@@ -82,8 +82,8 @@ asdf
 
 | Name  |
 
-> Question: Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)  
-> Question: Are there CTAs? (e.g. to maybe download a document like a PDF)
+> ⁉️ Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)  
+> ⁉️ Are there CTAs? (e.g. to maybe download a document like a PDF)
 
 <br />
 
@@ -99,7 +99,7 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections 
 
 See functional specs for Carousel <sup>[[f2](#f2)]</sup>
 
-> Question: Will the progress indicator be apart of the Carousel component, or part of the media viewer?
+> ⁉️ Will the progress indicator be apart of the Carousel component, or part of the media viewer?
 
 <br />
 
@@ -119,25 +119,38 @@ It will display (6 at most) sections with a button that has an `onClick` event a
 
 #### 4.2 Thumbnail
 ##### States
-| key | visual | name      | state    | description |
-|:--------- |:--------- |:--------- |:-------- |:----------- |
-| 4.2 |![image](https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png) | thumbnail | default    | This is the default state of the thumbnail image. |
-| 4.2 | | thumbnail        | `:hover`   |  |
-| 4.2 | | thumbnail        | `:focus`   |  |
-| 4.2 | | thumbnail        | `:active`  |  |
-| 4.2 | | thumbnail        | `:visited` |  |
+| key | visual | state    | description |
+|:--------- |:--------- |:-------- |:----------- |
+| 4.2 | <img src="https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png" width="130px" /> | default    | This is the default state of the thumbnail <sup>[[4.2](#42-thumbnail)]</sup> |
+| 4.2 | | `:hover`   |  |
+| 4.2 | | `:focus`   |  |
+| 4.2 | | `:active`  |  |
+| 4.2 | | `:visited` |  |
+
+##### Events
+
+| key | event      | description                 |
+|:--- |:---------- |:--------------------------- |
+| 1   | `onClick`  | Changes the exhibit <sup>[[2](#2-exhibit)]</sup> content `AND` changes thumbnail <sup>[[4.2](#42-thumbnail)]</sup> an active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> |
 
 #### 4.3 Active Thumbnail
-A thumbnail <sup>[[4.2](#4.2-thumbnail)]</sup>  becomes an active thumbnail when it is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item.
+A thumbnail <sup>[[4.2](#42-thumbnail)]</sup> becomes an active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> when it is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item.
+
+> 🚨The active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> is mostly if not all of part of the Carousel <sup>[[f2](#f2)]</sup> work
 
 ##### States
-| key | visual | name      | state    | description |
-|:--------- |:--------- |:--------- |:-------- |:----------- |
-| 4.3 | ![image](https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png) | active&nbsp;thumbnail | active     | The active thumbnail indicates its content is being viewed. |
-| 4.3 | | active thumbnail | `:hover`   |  |
-| 4.3 | | active thumbnail | `:focus`   |  |
-| 4.3 | | active thumbnail | `:active`  |  |
-| 4.3 | | active thumbnail | `:visited` |  |
+| key | visual | state    | description |
+|:--------- |:--------- |:-------- |:----------- |
+| 4.3 | <img src="https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png" width="130px" /> | default     | The active thumbnail <sup>[[4.3](#43-thumbnail)]</sup> indicates its content is being viewed. |
+| 4.3 | | `:hover`   |  |
+| 4.3 | | `:focus`   |  |
+| 4.3 | | `:active`  |  |
+| 4.3 | | `:visited` |  |
+
+##### Events
+| key | event      | description                 |
+|:--- |:---------- |:--------------------------- |
+| 4.3 | `onClick`  | None                        |
 
 
 
@@ -148,7 +161,7 @@ A thumbnail <sup>[[4.2](#4.2-thumbnail)]</sup>  becomes an active thumbnail when
 | 2   | active thumbnail  | `onClick`  | Nothing happens      |
 | 1   | thumbnail  | `onLoad`   |  |
 
-> Question: Should the film strip lazy load the content like image thumbnails?
+> ⁉️ Should the film strip lazy load the content like image thumbnails?
 
 #### Count conditions
 | key  | name .         | state    | description |
