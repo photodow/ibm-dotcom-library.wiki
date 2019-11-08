@@ -137,9 +137,7 @@ It will display (6 at most) sections with a button that has an `onClick` event a
 #### Aspect ratio
 The thumbnail's aspect ratio is set by the image provided. It has a `height: 100%` of the Carousel's <sup>[[f2](#f2)]</sup> container height, and the aspect ratio of the image sizes it down appropriately.
 
-> Question: Is this part of the Carousel definition?
-
-##### Example
+##### Visual example
 <img src="https://user-images.githubusercontent.com/3793636/68483697-a5511a00-0201-11ea-82e0-723b4c400c31.png" width="400px" />
 
 <br />
