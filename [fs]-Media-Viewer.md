@@ -18,7 +18,11 @@ The media viewer opens up a piece/series of content over the current page for a 
   </tr>
   <tr>
    <th>Dependencies</th>
-   <td><a href="#f1">f1</a>, <a href="#f2">f2</a></td>
+   <td>
+    Expressive Modal <sup>[<a href="#f1">f1</a>]</sup>
+    <br />
+    Carousel <sup>[<a href="#f2">f2</a>]</sup>
+   </td>
   </tr>
   <tr>
    <th>Status</th>
@@ -49,7 +53,9 @@ The media viewer opens up a piece/series of content over the current page for a 
 
 ![image](https://user-images.githubusercontent.com/3793636/68403497-a3745180-0142-11ea-9313-dd7cd2cf165a.png)
 
-The expressive modal contains the content to be viewed and launches the experience based on a user's interaction. **See functional specs for expressive modal <sup>[[f1](#f1)]</sup>**.
+The expressive modal wraps media viewer's content to be viewed, dims the background, and ultimately launches the experience based on a user's interaction.
+
+**See functional specs for expressive modal <sup>[[f1](#f1)]</sup>**
 
 [Back to top](#table-of-contents)
 
