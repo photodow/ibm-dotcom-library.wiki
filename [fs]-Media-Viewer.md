@@ -22,31 +22,36 @@ The media viewer opens up a piece/series of content over the current page for a 
   </tr>
   <tr>
    <th>Status</th>
-   <td>In progress ✍️</td>
+   <td>
+    In progress ✍️ <br />
+    <sub>(subject to change)<sub>
+   </td>
   </tr>
  </tbody>
-</table>
+</table><br />
+
+### Table of contents
+
+ - [[1] Expressive Modal](#1-expressive-modal)
+ - [[2] Exhibit](#2-exhibit)
+     - [[2a] Exhibit item](#2a-exhibit-item)
+     - [[2b] Exhibit details](#2b-exhibit-details)
+ - [[3] Content](#3-content)
+ - [[4] Carousel](#4-carousel)
+ - [[5] Film strip](#5-film-strip)
+     - [[5a] Active film](#5a-active-film)
 
 <br />
 
-![image](https://user-images.githubusercontent.com/3793636/68343998-b0962f80-00b3-11ea-89f7-903948511d48.png)
-
-
- - [Modal](#modal)
- -  [Exhibit](#exhibit)
-     - [Exhibit item](#exhibit-item)
-     - [Exhibit details](#exhibit-details)
- - [Content](#content)
- - [Carousel](#carousel)
- - [Film strip](#film-strip)
+![image](https://user-images.githubusercontent.com/3793636/68478996-df68ee80-01f6-11ea-80b0-70b488a22fce.png)
 
 <br />
 
-## Modal
+## [1] Expressive Modal
 
 ![image](https://user-images.githubusercontent.com/3793636/68403497-a3745180-0142-11ea-9313-dd7cd2cf165a.png)
 
-See functional specs for expressive modal <sup>[[1](#1)]</sup>
+The expressive modal contains the content to be viewed and launches the experience based on a user's interaction. See functional specs for expressive modal <sup>[[1](#1)]</sup>
 
 ## Exhibit
 
@@ -81,8 +86,8 @@ See functional specs for carousel <sup>[[2](#2)]</sup>
 
 See prototype https://codepen.io/photodow/full/jOOxQgd
 
-***
+<!-- ***
 
 <sup><a name="1">1</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Expressive-Modal">[fs] Expressive Modal</a></sup>
 <br />
-<sup><a name="2">2</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Carousel">[fs] Carousel</a></sup>
+<sup><a name="2">2</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Carousel">[fs] Carousel</a></sup> -->
