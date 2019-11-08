@@ -80,7 +80,7 @@ asdf
 
 | Name  |
 
-> Question: Are there different types of content? (e.g. table instead of 
+> Question: Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)  
 > Question: Are there CTAs? (e.g. to maybe download a document like a PDF)
 
 <br />
@@ -118,7 +118,7 @@ The film strip passes in the data an array of buttons to the carousel <sup>[[f2]
 #### States
 | visual | name      | state    | description |
 |:--------- |:--------- |:-------- |:----------- |
-|![image](https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png) | [1]&nbsp;thumbnail | default    | Ths is the default state of the thumbnail image. |
+|![image](https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png) | [1]&nbsp;thumbnail | default    | This is the default state of the thumbnail image. |
 |![image](https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png) | [2] thumbnail | active     | The thumbnail in the exhibit clearly indicates it's the active piece of content. The active state changes when a thumbnail is clicked on, or when the carousel <sup>[[f2](#f2)]</sup> progresses to the next item. |
 || [1,2]&nbsp;thumbnail | `:hover`     |  |
 || [1,2] thumbnail | `:focus`     |  |
