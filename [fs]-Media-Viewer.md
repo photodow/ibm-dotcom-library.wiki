@@ -129,8 +129,8 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections 
 
 | key | event        | description                 |
 |:--- |:------------ |:--------------------------- |
-| 4.2 | `onPrevious` | Updates Viewer <sup>[[2](#2-viewer)]</sup> to previous content in line |
-| 4.2 | `onNext`     | Updates Viewer <sup>[[2](#2-viewer)]</sup> to next content in line |
+| 4.2 | `onBack` | Updates Viewer <sup>[[2](#2-viewer)]</sup> to previous piece of content |
+| 4.2 | `onNext`     | Updates Viewer <sup>[[2](#2-viewer)]</sup> to next content in line  |
 
 > 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
 
