@@ -18,7 +18,7 @@ The media viewer opens up a piece/series of content over the current page for a 
   </tr>
   <tr>
    <th>Dependencies</th>
-   <td><a href="#1">1</a>, <a href="#2">2</a></td>
+   <td><a href="#f1">f1</a>, <a href="#f2">f2</a></td>
   </tr>
   <tr>
    <th>Status</th>
@@ -51,43 +51,43 @@ The media viewer opens up a piece/series of content over the current page for a 
 
 ![image](https://user-images.githubusercontent.com/3793636/68403497-a3745180-0142-11ea-9313-dd7cd2cf165a.png)
 
-The expressive modal contains the content to be viewed and launches the experience based on a user's interaction. See functional specs for expressive modal <sup>[[1](#1)]</sup>
+The expressive modal contains the content to be viewed and launches the experience based on a user's interaction. **See functional specs for expressive modal <sup>[[f1](#f1)]</sup>**.
 
-## Exhibit
+## [2] Exhibit
 
 ![image](https://user-images.githubusercontent.com/3793636/68414138-36b68280-0155-11ea-94be-85de8b3e5166.png)
 
 asdf
 
 
-### Exhibit item
+### [2a] Exhibit item
 
 asdf
 
 
-### Exhibit details
+### [2b] Exhibit details
 
 | Name  |
 
 > Question: Are there different types of content? (e.g. table instead of 
 > Question: Are there CTAs? (e.g. to maybe download a document like a PDF)
 
-## Carousel
+## [3] Carousel
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
 
-See functional specs for carousel <sup>[[2](#2)]</sup>
+See functional specs for carousel <sup>[[f2](#f2)]</sup>
 
 > Question: Will the progress indicator be apart of the carousel component, or part of the media viewer?
 
-## Film strip
+## [4] Film strip
 
 ![image](https://user-images.githubusercontent.com/3793636/68413805-995b4e80-0154-11ea-80f0-bc946baaf6c4.png)
 
 See prototype https://codepen.io/photodow/full/jOOxQgd
 
-<!-- ***
+***
 
-<sup><a name="1">1</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Expressive-Modal">[fs] Expressive Modal</a></sup>
+<sup><a name="f1">f1</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Expressive-Modal">[fs] Expressive Modal</a></sup>
 <br />
-<sup><a name="2">2</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Carousel">[fs] Carousel</a></sup> -->
+<sup><a name="f2">f2</a>: <a href="https://github.com/photodow/ibm-dotcom-library/wiki/%5Bfs%5D-Carousel">[fs] Carousel</a></sup>
