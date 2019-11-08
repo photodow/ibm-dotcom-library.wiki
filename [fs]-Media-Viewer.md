@@ -100,7 +100,37 @@ asdf
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
 
-The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections of content for the user to loop through. The media viewer will display (6 at most) sections with a button and an `onClick` event attached. See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
+The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections of content for the user to loop through.
+
+##### Data
+
+| key | example         | description          |
+|:--- |:----------------- |:-------------------- |
+| 4.1 |```jsx
+[
+ <Thumbnail {...thumbnailProps1} />,
+ <Thumbnail {...thumbnailProps2} />,
+ <Thumbnail {...thumbnailProps3} />,
+ <Thumbnail {...thumbnailProps4} />,
+ <Thumbnail {...thumbnailProps5} />,
+ <Thumbnail {...thumbnailProps6} />
+]
+```| Carousel <sup>[[f2](#f2)]</sup> renders `null` |
+| 4.1 | `thumbnails >= 2` | renders component    |
+
+##### Logic
+
+| key | condition         | description          |
+|:--- |:----------------- |:-------------------- |
+| 4.1 | `thumbnails <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
+| 4.1 | `thumbnails >= 2` | renders component    |
+
+##### Events
+
+| key | event        | description                 |
+|:--- |:------------ |:--------------------------- |
+| 4.2 | `onPrevious` | Updates Viewer <sup>[[2](#2-viewer)]</sup> to previous content in line |
+| 4.2 | `onNext`     | Updates Viewer <sup>[[2](#2-viewer)]</sup> to next content in line |
 
 > 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
 
@@ -121,11 +151,10 @@ The Thumbnails <sup>[[4](#4-thumbnails)]</sup> passes in an array of buttons to 
 The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnails <sup>[[4.2](#42-thumbnail)]</sup>, and Active Thumbnails <sup>[[4.3](#43-active-thumbnail)]</sup>
 
 ##### Logic
-| key | condition         | description         |
-|:--- |:----------------- |:------------------- |
+| key | condition         | description          |
+|:--- |:----------------- |:-------------------- |
 | 4.1 | `thumbnails <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
-| 4.1 | `thumbnails >= 2` | renders component   |
-| 4.1 | `thumbnails <= 6` | in view at all time |
+| 4.1 | `thumbnails >= 2` | renders component    |
 
 > ❓Should some (if not all) of this logic be baked into the Carousel <sup>[[f2](#f2)]</sup> work?
 
