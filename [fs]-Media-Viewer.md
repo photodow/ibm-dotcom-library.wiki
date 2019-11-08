@@ -36,10 +36,8 @@ The media viewer opens up a piece/series of content over the current page for a 
  - [[2] Exhibit](#2-exhibit)
      - [[2a] Exhibit item](#2a-exhibit-item)
      - [[2b] Exhibit details](#2b-exhibit-details)
- - [[3] Content](#3-content)
- - [[4] Carousel](#4-carousel)
- - [[5] Film strip](#5-film-strip)
-     - [[5a] Active film](#5a-active-film)
+ - [[3] Carousel](#3-carousel)
+ - [[4] Film strip](#4-film-strip)
 
 <br />
 
