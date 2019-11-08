@@ -103,6 +103,7 @@ asdf
 The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections of content for the user to loop through. The media viewer will display (6 at most) sections with a button and an `onClick` event attached. See the prototype <sup>[[f4](f4)]</sup> built to demonstrate how this should function.
 
 > 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
+
 > 👀 **See a working prototype <sup>[[f4](f4)]</sup>**
 
 <br />
