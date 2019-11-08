@@ -104,7 +104,7 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in sections 
 
 > 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
 
-> 👀 **See a working prototype <sup>[[f4](f4)]</sup>**
+> 👀 **See a working prototype <sup>[[f4](#f4)]</sup>**
 
 <br />
 
