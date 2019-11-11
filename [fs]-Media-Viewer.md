@@ -66,11 +66,11 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 | <sup>(required)</sup> | `media`                | `Array`   |                |
 | <sup>(required)</sup> | `media[#]`             | `Object`  |                |
 | <sup>(required)</sup> | `media[#].src`         | `String`  |                |
-| <sup>(required)</sup> | `media[#].alt`         | `String`  | `media[#].title \|\| media[#].description`             |
-|                       | `media[#].type`        | `String`  | "image"        |
-|                       | `media[#].active`      | `Boolean` | `false`        |
+| <sup>(required)</sup> | `media[#].alt`         | `String`  |                |
 |                       | `media[#].title`       | `String`  |                |
 |                       | `media[#].description` | `String`  |                |
+|                       | `media[#].type`        | `String`  | "image"        |
+|                       | `media[#].active`      | `Boolean` | `false`        |
 |                       | `media[#].srcThumb`    | `String`  | `media[#].src` |
 
 ##### React / Data example
