@@ -57,7 +57,7 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 
 ## 1 Expressive Modal
 
-![image](https://user-images.githubusercontent.com/3793636/68403497-a3745180-0142-11ea-9313-dd7cd2cf165a.png)
+![image](https://user-images.githubusercontent.com/3793636/68598679-daa97200-0464-11ea-8501-d651b1cba5cc.png)
 
 The Expressive Modal <sup>[[f1](#f1)]</sup> wraps the Media Viewer's content to be viewed, dims the background, and ultimately launches the experience based on a user's interaction.
 
@@ -96,7 +96,7 @@ asdf
 
 ## 3 Carousel
 
-![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
+![image](https://user-images.githubusercontent.com/3793636/68598056-a6818180-0463-11ea-8562-7e1611b9c521.png)
 
 The Carousel <sup>[[f2](#f2)]</sup> allows the Media Viewer to pass in slides of content for the user to loop through. In the Media Viewer's case, that content would be Thumbnails <sup>[[4.1](#41-thumbnail)]</sup>.
 
@@ -111,8 +111,8 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the Media Viewer to pass in slides of
 
 | key | event        | description                 |
 |:--- |:------------ |:--------------------------- |
-| 3 | `onBack` | Updates Viewer <sup>[[2](#2-viewer)]</sup> to previous piece of content |
-| 3 | `onNext`     | Updates Viewer <sup>[[2](#2-viewer)]</sup> to next content in line  |
+| 3.1 | `onBack` | Updates Viewer <sup>[[2](#2-viewer)]</sup> to previous piece of content |
+| 3.2 | `onNext`     | Updates Viewer <sup>[[2](#2-viewer)]</sup> to next content in line  |
 
 ##### React / Data example
 
@@ -220,6 +220,8 @@ The Thumbnail's <sup>[[4.1](#41-thumbnail)]</sup> aspect ratio is set by the ima
 <br />
 
 ## 5 Progress Indicator
+
+![image](https://user-images.githubusercontent.com/3793636/68598296-20b20600-0464-11ea-92db-4a244c6846c3.png)
 
 > ❓Will the progress indicator be apart of the Carousel component, or part of the Media Viewer?
 
