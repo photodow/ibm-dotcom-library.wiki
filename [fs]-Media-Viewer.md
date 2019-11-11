@@ -1,4 +1,4 @@
-The media viewer opens up a piece/series of content over the current page for a closer/detailed look. The background is dimmed to give focus to the content being interacted with. It's great for slideshows and galleries, or anywhere you might not have a lot of room to see the piece of content.
+The Media Viewer opens up a piece/series of content over the current page for a closer/detailed look. The background is dimmed to give focus to the content being interacted with. It's great for slideshows and galleries, or anywhere you might not have a lot of room to see the piece of content.
 
 <br />
 
@@ -59,7 +59,7 @@ The media viewer opens up a piece/series of content over the current page for a 
 
 ![image](https://user-images.githubusercontent.com/3793636/68403497-a3745180-0142-11ea-9313-dd7cd2cf165a.png)
 
-The Expressive Modal <sup>[[f1](#f1)]</sup> wraps the media viewer's content to be viewed, dims the background, and ultimately launches the experience based on a user's interaction.
+The Expressive Modal <sup>[[f1](#f1)]</sup> wraps the Media Viewer's content to be viewed, dims the background, and ultimately launches the experience based on a user's interaction.
 
 > 👀**See functional specs for Expressive Modal <sup>[[f1](#f1)]</sup>**
 
@@ -98,7 +98,7 @@ asdf
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
 
-The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in slides of content for the user to loop through. In the Media Viewer's case, that content would be Thumbnails <sup>[[4.1](#41-thumbnail)]</sup>.
+The Carousel <sup>[[f2](#f2)]</sup> allows the Media Viewer to pass in slides of content for the user to loop through. In the Media Viewer's case, that content would be Thumbnails <sup>[[4.1](#41-thumbnail)]</sup>.
 
 ##### Logic
 
@@ -221,7 +221,7 @@ The Thumbnail's <sup>[[4.1](#41-thumbnail)]</sup> aspect ratio is set by the ima
 
 ## 5 Progress Indicator
 
-> ❓Will the progress indicator be apart of the Carousel component, or part of the media viewer?
+> ❓Will the progress indicator be apart of the Carousel component, or part of the Media Viewer?
 
 <br />
 
