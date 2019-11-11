@@ -190,8 +190,8 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the Media Viewer to pass in slides of
 
 | key | condition         | description          |
 |:--- |:----------------- |:-------------------- |
-| 3 | `slides <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
-| 3 | `slides >= 2` | renders component    |
+| 3 | `media.length === 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
+| 3 | `media.length >= 2` | renders component    |
 
 ##### Example visual with 1 media object
 <img src="https://user-images.githubusercontent.com/3793636/68614089-d17ccd00-0485-11ea-8096-58567c52a19f.png" width="50%" />
