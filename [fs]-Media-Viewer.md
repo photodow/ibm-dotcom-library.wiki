@@ -42,8 +42,9 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 
  - [1 Expressive Modal](#1-expressive-modal)
  - [2 Viewer](#2-viewer)
-     - [2.1 Viewer media](#21-viewer-media)
-     - [2.2 Viewer details](#22-viewer-details)
+     - [2.1 Viewer Media](#21-viewer-media)
+     - [2.2 Viewer Title](#22-viewer-title)
+     - [2.3 Viewer Description](#23-viewer-description)
  - [3 Carousel](#3-carousel)
  - [4 Thumbnails](#4-thumbnails)
      - [4.1 Thumbnail](#41-thumbnail)
@@ -121,12 +122,33 @@ asdf
 
 ### 2.1 Viewer Media
 
-asdf
+##### Logic
+
+| key | condition                                  | description         |
+|:--- |:------------------------------------------ |:------------------- |
+| 2.2 | `!media[#].title && !media[#].description` | Span full width     |
+| 2.2 | `media[#].title \|\| media[#].description` | Span partial width  |
+
+> 👀 **See design specs <sup>[[#f6](#f6)]</sup> for proper grid alignement**
+
+### 2.2 Viewer Details
+
+##### Logic
+
+| key | condition               | description         |
+|:--- |:----------------------- |:------------------- |
+| 2.2 | `!media[#].title`       | Renders `null`      |
+| 2.2 | `media[#].title`        | Renders title       |
 
 
 ### 2.2 Viewer Details
 
-| Name  |
+##### Logic
+
+| key | condition               | description         |
+|:--- |:----------------------- |:------------------- |
+| 2.2 | `!media[#].description` | Renders `null`      |
+| 2.2 | `media[#].description`  | Renders description |
 
 > ❓ Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)
 
@@ -286,3 +308,8 @@ The Thumbnail's <sup>[[4.1](#41-thumbnail)]</sup> aspect ratio is set by the ima
 <sup><a name="f3">f3</a>: <a href="#">Wireframes (Coming soon)</a></sup>
 <br />
 <sup><a name="f4">f4</a>: <a href="https://codepen.io/photodow/full/jOOxQgd">Carousel prototype</a></sup>
+<br />
+<sup><a name="f5">f5</a>: <a href="#">Designs (Coming soon)</a></sup>
+<br />
+<sup><a name="f6">f6</a>: <a href="#">Design specs (Coming soon)</a></sup>
+<br />
