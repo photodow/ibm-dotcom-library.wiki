@@ -63,15 +63,15 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 
 |                       | data                   | type      | default        | description   |
 |:----------------------|:---------------------- |:--------- |:-------------- |:------------- |
-| <sup>(required)</sup> | `media`                | `Array`   | ''             |  |
-| <sup>(required)</sup> | `media[#]`             | `Object`  | ''             |  |
-| <sup>(required)</sup> | `media[#].src`         | `String`  | ''             |  |
+| <sup>(required)</sup> | `media`                | `Array`   |                |  |
+| <sup>(required)</sup> | `media[#]`             | `Object`  |                |  |
+| <sup>(required)</sup> | `media[#].src`         | `String`  |                |  |
 | <sup>(required)</sup> | `media[#].alt`         | `String`  | `media[#].title \|\| media[#].description`             |  |
 |                       | `media[#].type`        | `String`  | "image"        |  |
 |                       | `media[#].active`      | `Boolean` | `false`        | Sets the active slide. |
 |                       | `media[#].srcThumb`    | `String`  | `media[#].src` |  |
-|                       | `media[#].title`       | `String`  | ''             |  |
-|                       | `media[#].description` | `String`  | ''             |  |
+|                       | `media[#].title`       | `String`  |                |  |
+|                       | `media[#].description` | `String`  |                |  |
 
 ##### React / Data example
 
