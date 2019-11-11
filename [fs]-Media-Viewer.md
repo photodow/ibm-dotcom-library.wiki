@@ -51,7 +51,7 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 
 <br />
 
-![image](https://user-images.githubusercontent.com/3793636/68478996-df68ee80-01f6-11ea-80b0-70b488a22fce.png)
+![image](https://user-images.githubusercontent.com/3793636/68600933-f9116c80-0468-11ea-82e1-da928ef22f28.png)
 
 <br />
 
@@ -65,8 +65,7 @@ The Expressive Modal <sup>[[f1](#f1)]</sup> wraps the Media Viewer's content to 
 
 | key | event      | description                     |
 |:--- |:---------- |:------------------------------- |
-| 1   | `onClose`    | Resets the Media Viewer's state |
-| 1   | `onOpen`     | Sets the Media Viewer's state   |
+| 1   | `onOpen`     | Sets the Media Viewer's state. Start with the first piece of media unless otherwise specified. |
 
 > 👀 **See functional specs for Expressive Modal <sup>[[f1](#f1)]</sup>**
 
