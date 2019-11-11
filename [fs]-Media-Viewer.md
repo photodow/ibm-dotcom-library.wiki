@@ -61,7 +61,14 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 
 The Expressive Modal <sup>[[f1](#f1)]</sup> wraps the Media Viewer's content to be viewed, dims the background, and ultimately launches the experience based on a user's interaction.
 
-> 👀**See functional specs for Expressive Modal <sup>[[f1](#f1)]</sup>**
+##### Events
+
+| key | event      | description                     |
+|:--- |:---------- |:------------------------------- |
+| 1   | `onClose`    | Resets the Media Viewer's state |
+| 1   | `onOpen`     | Sets the Media Viewer's state   |
+
+> 👀 **See functional specs for Expressive Modal <sup>[[f1](#f1)]</sup>**
 
 <br />
 
@@ -84,9 +91,9 @@ asdf
 
 | Name  |
 
-> ❓Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)
+> ❓ Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)
 
-> ❓Are there CTAs? (e.g. to maybe download a document like a PDF)
+> ❓ Are there CTAs? (e.g. to maybe download a document like a PDF)
 
 <br />
 
@@ -131,7 +138,7 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the Media Viewer to pass in slides of
 />
 ```
 
-> ❓Do we want to be able to pass in an active slide? So instead of starting at 1 every time there could be a scenario where we want to start on slide 6.
+> ❓ Do we want to be able to pass in an active slide? So instead of starting at 1 every time there could be a scenario where we want to start on slide 6.
 
 > 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
 
@@ -190,7 +197,7 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 > 👻 4.3 Active Thumbnail is hiding for now. Moving to Carousel <sup>[[f2](#f2)]</sup> work.
 <!-- #### 4.3 Active Thumbnail
 >
->> 🚨The Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> is mostly, if not all of it should be included within the Carousel <sup>[[f2](#f2)]</sup> work. We shouldn't even need to pass in any type of events (e.g. `onClick`)
+>> 🚨 The Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> is mostly, if not all of it should be included within the Carousel <sup>[[f2](#f2)]</sup> work. We shouldn't even need to pass in any type of events (e.g. `onClick`)
 >
 >A Thumbnail <sup>[[4.2](#42-thumbnail)]</sup> becomes an Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> when it is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item.
 >
@@ -225,7 +232,7 @@ The Thumbnail's <sup>[[4.1](#41-thumbnail)]</sup> aspect ratio is set by the ima
 
 ![image](https://user-images.githubusercontent.com/3793636/68598296-20b20600-0464-11ea-92db-4a244c6846c3.png)
 
-> ❓Will the progress indicator be apart of the Carousel component, or part of the Media Viewer?
+> ❓ Will the progress indicator be apart of the Carousel component, or part of the Media Viewer?
 
 <br />
 
