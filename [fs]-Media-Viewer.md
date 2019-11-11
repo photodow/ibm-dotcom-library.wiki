@@ -98,7 +98,7 @@ asdf
 
 ![image](https://user-images.githubusercontent.com/3793636/68413910-cf98ce00-0154-11ea-9994-17a587c077da.png)
 
-The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in slides of content for the user to loop through.
+The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in slides of content for the user to loop through. In the Media Viewer's case, that content would be Thumbnails <sup>[[4.1](#41-thumbnail)]</sup>.
 
 ##### Logic
 
