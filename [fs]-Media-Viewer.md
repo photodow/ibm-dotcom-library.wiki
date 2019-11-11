@@ -53,6 +53,12 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 
 ![image](https://user-images.githubusercontent.com/3793636/68600933-f9116c80-0468-11ea-82e1-da928ef22f28.png)
 
+##### Events
+
+| key | event      | description                     |
+|:--- |:---------- |:------------------------------- |
+| 1   | `onOpen`     | Sets the Media Viewer's initial state. Start with the first piece of media unless otherwise specified. |
+
 <br />
 
 ## 1 Expressive Modal
@@ -60,14 +66,6 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 ![image](https://user-images.githubusercontent.com/3793636/68598679-daa97200-0464-11ea-8501-d651b1cba5cc.png)
 
 The Expressive Modal <sup>[[f1](#f1)]</sup> wraps the Media Viewer's content to be viewed, dims the background, and ultimately launches the experience based on a user's interaction.
-
-##### Events
-
-| key | event      | description                     |
-|:--- |:---------- |:------------------------------- |
-| 1   | `onOpen`     | Sets the Media Viewer's state. Start with the first piece of media unless otherwise specified. |
-
-> 🚨 The `onOpen` event doesn't technically touch the Expressive Modal, and should probably be moved to a more general area to be documented.
 
 > 👀 **See functional specs for Expressive Modal <sup>[[f1](#f1)]</sup>**
 
