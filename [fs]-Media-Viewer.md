@@ -146,7 +146,8 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in slides of
 
 The Thumbnails <sup>[[4](#4-thumbnails)]</sup> passes in an array of Thumbnail <sup>[[4](#4-thumbnails)]</sup> components to the Carousel <sup>[[f2](#f2)]</sup>. Each button should have an event attached that will change the state of the Thumbnail <sup>[[4](#4-thumbnails)]</sup>, and the content within the Viewer <sup>[[2](#2-viewer)]</sup>. There must be two or more buttons present to render. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the Thumbnails <sup>[[4](#4-thumbnails)]</sup> will change.
 
-#### 4.1 Thumbnail List
+> 👻4.1 Thumbnail List is hiding for now. Moved content to Carousel <sup>[[3](#3-carousel)]</sup> specs above.
+<!-- #### 4.1 Thumbnail List
 The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnails <sup>[[4.2](#42-thumbnail)]</sup>, and Active Thumbnails <sup>[[4.3](#43-active-thumbnail)]</sup>
 
 ##### Logic
@@ -155,9 +156,10 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 | 4.1 | `thumbnails <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
 | 4.1 | `thumbnails >= 2` | renders component    |
 
-> ❓Should the Thumbnails <sup>[[4](#4-thumbnails)]</sup> lazy load its content? Should this be considered for the Carousel <sup>[[f2](#f2)]</sup> work?
+> ❓Should the Thumbnails <sup>[[4](#4-thumbnails)]</sup> lazy load its content? Should this be considered for the Carousel <sup>[[f2](#f2)]</sup> work? -->
 
 #### 4.2 Thumbnail
+
 ##### States
 | key | visual | state    | description |
 |:--------- |:--------- |:-------- |:----------- |
@@ -171,27 +173,40 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 
 | key | event      | description                 |
 |:--- |:---------- |:--------------------------- |
-| 4.2 | `onClick`  | Changes the Viewer <sup>[[2](#2-viewer)]</sup> content `AND` changes Thumbnail <sup>[[4.2](#42-thumbnail)]</sup> an Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> |
+| 4.2 | `onClick`  | Changes the Viewer <sup>[[2](#2-viewer)]</sup> content<br /> |
 
-#### 4.3 Active Thumbnail
+> 👻 4.2 `onClick` Changes Thumbnail <sup>[[4.2](#42-thumbnail)]</sup> to an Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> is moving to Carousel <sup>[[f2](#f2)]</sup> work.
 
-> 🚨The Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> is mostly, if not all of it should be included within the Carousel <sup>[[f2](#f2)]</sup> work. We shouldn't even need to pass in any type of events (e.g. `onClick`)
+##### React / Data Example
 
-A Thumbnail <sup>[[4.2](#42-thumbnail)]</sup> becomes an Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> when it is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item.
+```jsx
+<Thumbnail
+  src={img.url}
+  alt={img.alt}
+  onClick={changeViewer}
+/>
+```
 
-##### States
-| key | visual | state    | description |
-|:--------- |:--------- |:-------- |:----------- |
-| 4.3 | <img src="https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png" width="130px" /> | default     | The Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> indicates its content is being viewed. |
-| 4.3 | | `:hover`   |  |
-| 4.3 | | `:focus`   |  |
-| 4.3 | | `:active`  |  |
-| 4.3 | | `:visited` |  |
-
-##### Events
-| key | event      | description                 |
-|:--- |:---------- |:--------------------------- |
-| 4.3 | `onClick`  | None                        |
+> 👻4.3 Active Thumbnail is hiding for now. Moving to Carousel <sup>[[f2](#f2)]</sup> work.
+<!-- #### 4.3 Active Thumbnail
+>
+>> 🚨The Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> is mostly, if not all of it should be included within the Carousel <sup>[[f2](#f2)]</sup> work. We shouldn't even need to pass in any type of events (e.g. `onClick`)
+>
+>A Thumbnail <sup>[[4.2](#42-thumbnail)]</sup> becomes an Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> when it is clicked on, or when the Carousel <sup>[[f2](#f2)]</sup> progresses to the next item.
+>
+>##### States
+>| key | visual | state    | description |
+>|:--------- |:--------- |:-------- |:----------- |
+>| 4.3 | <img src="https://user-images.githubusercontent.com/3793636/68481584-3a054900-01fd-11ea-8198-031ba2b38e6b.png" width="130px" /> | default     | The Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> indicates its content is being viewed. |
+>| 4.3 | | `:hover`   |  |
+>| 4.3 | | `:focus`   |  |
+>| 4.3 | | `:active`  |  |
+>| 4.3 | | `:visited` |  |
+>
+>##### Events
+>| key | event      | description                 |
+>|:--- |:---------- |:--------------------------- |
+>| 4.3 | `onClick`  | None                        | -->
 
 #### Aspect ratio
 The Thumbnail's <sup>[[4.2](#42-thumbnail)]</sup><sup>[[4.3](#43-active-thumbnail)]</sup> aspect ratio is set by the image provided. It has a `height: 100%` of the Carousel's <sup>[[f2](#f2)]</sup> container height, and the aspect ratio of the image sizes it down/up appropriately.
