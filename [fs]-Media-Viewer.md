@@ -118,7 +118,18 @@ The Expressive Modal <sup>[[f1](#f1)]</sup> wraps the Media Viewer's content to 
 
 ![image](https://user-images.githubusercontent.com/3793636/68414138-36b68280-0155-11ea-94be-85de8b3e5166.png)
 
-asdf
+[Add a description here]
+
+##### Logic
+
+| key | condition             | description         |
+|:--- |:--------------------- |:------------------- |
+| 2   | `media.length === 1` | Stack media, title, and description <sup>[[2.1](21-viewer-media)][[2.2](22-viewer-title)][[2.3](23-viewer-description)]</sup>   |
+
+##### Example visual with 1 media object
+<img src="https://user-images.githubusercontent.com/3793636/68614089-d17ccd00-0485-11ea-8096-58567c52a19f.png" width="50%" />
+
+> 👀 See logic for Carousel <sup>[[3](3-carousel)]</sup> returning `null`
 
 ### 2.1 Viewer Media
 
@@ -131,7 +142,10 @@ asdf
 
 > 👀 **See design specs <sup>[[#f6](#f6)]</sup> for proper grid alignement**
 
-### 2.2 Viewer Details
+##### Example visual at full width
+<img src="https://user-images.githubusercontent.com/3793636/68613800-31bf3f00-0485-11ea-831f-3ce8e7db8fa9.png" width="50%" />
+
+### 2.2 Viewer Title
 
 ##### Logic
 
@@ -140,8 +154,11 @@ asdf
 | 2.2 | `!media[#].title`       | Renders `null`      |
 | 2.2 | `media[#].title`        | Renders title       |
 
+##### Example visual without title
+<img src="https://user-images.githubusercontent.com/3793636/68613898-6501ce00-0485-11ea-8c7e-bfcf75bda40e.png" width="50%" />
 
-### 2.2 Viewer Details
+
+### 2.3 Viewer Description
 
 ##### Logic
 
@@ -149,6 +166,9 @@ asdf
 |:--- |:----------------------- |:------------------- |
 | 2.3 | `!media[#].description` | Renders `null`      |
 | 2.3 | `media[#].description`  | Renders description |
+
+##### Example visual without description
+<img src="https://user-images.githubusercontent.com/3793636/68613966-882c7d80-0485-11ea-88d6-bbc010825e07.png" width="50%" />
 
 > ❓ Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)
 
@@ -172,6 +192,11 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the Media Viewer to pass in slides of
 |:--- |:----------------- |:-------------------- |
 | 3 | `slides <= 1` | Carousel <sup>[[f2](#f2)]</sup> renders `null` |
 | 3 | `slides >= 2` | renders component    |
+
+##### Example visual with 1 media object
+<img src="https://user-images.githubusercontent.com/3793636/68614089-d17ccd00-0485-11ea-8096-58567c52a19f.png" width="50%" />
+
+> 👀 See logic for Viewer <sup>[[2](2-viewer)]</sup> layout change
 
 ##### Events
 
