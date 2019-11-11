@@ -42,7 +42,7 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 
  - [1 Expressive Modal](#1-expressive-modal)
  - [2 Viewer](#2-viewer)
-     - [2.2 Viewer item](#22-viewer-item)
+     - [2.2 Viewer media](#22-viewer-media)
      - [2.2 Viewer details](#22-viewer-details)
  - [3 Carousel](#3-carousel)
  - [4 Thumbnails](#4-thumbnails)
@@ -119,12 +119,12 @@ The Expressive Modal <sup>[[f1](#f1)]</sup> wraps the Media Viewer's content to 
 
 asdf
 
-### 2.1 Viewer item
+### 2.1 Viewer Media
 
 asdf
 
 
-### 2.2 Viewer details
+### 2.2 Viewer Details
 
 | Name  |
 
