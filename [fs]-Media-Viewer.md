@@ -131,6 +131,8 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the Media Viewer to pass in slides of
 />
 ```
 
+> ❓Do we want to be able to pass in an active slide? So instead of starting at 1 every time there could be a scenario where we want to start on slide 6.
+
 > 👀 **See functional specs for Carousel <sup>[[f2](#f2)]</sup>**
 
 <br />
