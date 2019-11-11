@@ -58,6 +58,7 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 | event      | description                     |
 |:---------- |:------------------------------- |
 | `onOpen`     | Sets the Media Viewer's initial state. Start with the first piece of media unless otherwise specified. |
+| `onClose`     | Reset state of Media Viewer. (e.g. stop playing videos) |
 
 ##### Props
 
