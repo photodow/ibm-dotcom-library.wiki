@@ -57,7 +57,7 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 
 | key | event      | description                     |
 |:--- |:---------- |:------------------------------- |
-| 1   | `onOpen`     | Sets the Media Viewer's initial state. Start with the first piece of media unless otherwise specified. |
+| 0   | `onOpen`     | Sets the Media Viewer's initial state. Start with the first piece of media unless otherwise specified. |
 
 <br />
 
