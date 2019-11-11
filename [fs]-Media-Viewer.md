@@ -146,7 +146,7 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in slides of
 
 The Thumbnails <sup>[[4](#4-thumbnails)]</sup> passes in an array of Thumbnail <sup>[[4](#4-thumbnails)]</sup> components to the Carousel <sup>[[f2](#f2)]</sup>. Each button should have an event attached that will change the state of the Thumbnail <sup>[[4](#4-thumbnails)]</sup>, and the content within the Viewer <sup>[[2](#2-viewer)]</sup>. There must be two or more buttons present to render. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the Thumbnails <sup>[[4](#4-thumbnails)]</sup> will change.
 
-> 👻4.1 Thumbnail List is hiding for now. Moved content to Carousel <sup>[[3](#3-carousel)]</sup> specs above.
+> 👻 4.1 Thumbnail List is hiding for now. Moved content to Carousel <sup>[[3](#3-carousel)]</sup> specs above.
 <!-- #### 4.1 Thumbnail List
 The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnails <sup>[[4.2](#42-thumbnail)]</sup>, and Active Thumbnails <sup>[[4.3](#43-active-thumbnail)]</sup>
 
