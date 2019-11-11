@@ -73,6 +73,9 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 |                       | `media[#].active`      | `Boolean` | `false`        |
 |                       | `media[#].srcThumb`    | `String`  | `media[#].src` |
 
+
+> ❓ Do we need options to override next/back labels? This could impact the Carousel <sup>[[f2](#f2)]</sup> work
+
 ##### React / Data example
 
 ```jsx
