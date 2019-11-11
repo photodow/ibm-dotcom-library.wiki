@@ -207,7 +207,7 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 >| 4.3 | `onClick`  | None                        | -->
 
 #### Aspect ratio
-The Thumbnail's <sup>[[4.2](#42-thumbnail)]</sup><sup>[[4.3](#43-active-thumbnail)]</sup> aspect ratio is set by the image provided. It has a `height: 100%` of the Carousel's <sup>[[f2](#f2)]</sup> container height, and the aspect ratio of the image sizes it down/up appropriately.
+The Thumbnail's <sup>[[4.1](#41-thumbnail)]</sup> aspect ratio is set by the image provided. It has a `height: 100%` of the Carousel's <sup>[[f2](#f2)]</sup> container height, and the aspect ratio of the image sizes it down/up appropriately.
 
 ##### Visual example
 <img src="https://user-images.githubusercontent.com/3793636/68483697-a5511a00-0201-11ea-82e0-723b4c400c31.png" width="400px" />
