@@ -78,6 +78,8 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 
 > ❓ Do we need options to override next/back labels? This could impact the Carousel <sup>[[f2](#f2)]</sup> work
 
+> ❓ Do we want to open up events to be added to, or overridden?
+
 ##### React / Data example
 
 ```jsx
@@ -116,15 +118,16 @@ The Expressive Modal <sup>[[f1](#f1)]</sup> wraps the Media Viewer's content to 
 
 ## 2 Viewer
 
-![image](https://user-images.githubusercontent.com/3793636/68414138-36b68280-0155-11ea-94be-85de8b3e5166.png)
+![image](https://user-images.githubusercontent.com/3793636/68616282-5b2e9980-048a-11ea-9e43-840b72e4e0ee.png)
 
-[Add a description here]
+The viewer contains all the details for a given media object being viewed. It presents a large piece of media to be viewed with supporting title and description to provide the user with more information about what they are looking at.
 
 ##### Logic
 
 | key | condition             | description         |
 |:--- |:--------------------- |:------------------- |
 | 2   | `media.length === 1` | Stack media, title, and description <sup>[[2.1](21-viewer-media)][[2.2](22-viewer-title)][[2.3](23-viewer-description)]</sup>   |
+| 2   | `media.length >= 1` | `@lg-breakpoint` Media <sup>[[2.1](21-viewer-media)]</sup> left, Title <sup>[[2.2](22-viewer-title)]</sup> and Description <sup>[[2.3](23-viewer-description)]</sup> right |
 
 ##### Example visual with 1 media object
 <img src="https://user-images.githubusercontent.com/3793636/68614089-d17ccd00-0485-11ea-8096-58567c52a19f.png" width="50%" />
