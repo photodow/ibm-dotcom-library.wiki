@@ -42,7 +42,7 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 
  - [1 Expressive Modal](#1-expressive-modal)
  - [2 Viewer](#2-viewer)
-     - [2.2 Viewer media](#21-viewer-media)
+     - [2.1 Viewer media](#21-viewer-media)
      - [2.2 Viewer details](#22-viewer-details)
  - [3 Carousel](#3-carousel)
  - [4 Thumbnails](#4-thumbnails)
