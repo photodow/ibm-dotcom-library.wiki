@@ -67,7 +67,7 @@ The Expressive Modal <sup>[[f1](#f1)]</sup> wraps the Media Viewer's content to 
 |:--- |:---------- |:------------------------------- |
 | 1   | `onOpen`     | Sets the Media Viewer's state. Start with the first piece of media unless otherwise specified. |
 
-> 🚨 The `onOpen` may not be specific to the Expressive Modal, and should be moved to a more general area to be documented.
+> 🚨 The `onOpen` event doesn't technically touch the Expressive Modal, and should probably be moved to a more general area to be documented.
 
 > 👀 **See functional specs for Expressive Modal <sup>[[f1](#f1)]</sup>**
 
