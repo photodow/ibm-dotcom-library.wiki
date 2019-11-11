@@ -126,8 +126,8 @@ asdf
 
 | key | condition                                  | description         |
 |:--- |:------------------------------------------ |:------------------- |
-| 2.2 | `!media[#].title && !media[#].description` | Span full width     |
-| 2.2 | `media[#].title \|\| media[#].description` | Span partial width  |
+| 2.1 | `!media[#].title && !media[#].description` | Span full width     |
+| 2.1 | `media[#].title \|\| media[#].description` | Span partial width  |
 
 > 👀 **See design specs <sup>[[#f6](#f6)]</sup> for proper grid alignement**
 
@@ -147,8 +147,8 @@ asdf
 
 | key | condition               | description         |
 |:--- |:----------------------- |:------------------- |
-| 2.2 | `!media[#].description` | Renders `null`      |
-| 2.2 | `media[#].description`  | Renders description |
+| 2.3 | `!media[#].description` | Renders `null`      |
+| 2.3 | `media[#].description`  | Renders description |
 
 > ❓ Are there different types of content? (e.g. table instead of paragraph, links, italics, bold?)
 
