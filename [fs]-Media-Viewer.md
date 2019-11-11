@@ -171,7 +171,7 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 
 | key | event      | description                 |
 |:--- |:---------- |:--------------------------- |
-| 4.2 | `onClick`  | Changes the Viewer <sup>[[2](#2-viewer)]</sup> content<br /> |
+| 4.1 | `onClick`  | Changes the Viewer <sup>[[2](#2-viewer)]</sup> content<br /> |
 
 > 👻 Legacy 4.2 `onClick` Changes Thumbnail <sup>[[4.2](#42-thumbnail)]</sup> to an Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> is moving to Carousel <sup>[[f2](#f2)]</sup> work.
 
