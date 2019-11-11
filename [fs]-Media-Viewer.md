@@ -46,9 +46,7 @@ The media viewer opens up a piece/series of content over the current page for a 
      - [2.2 Viewer details](#22-viewer-details)
  - [3 Carousel](#3-carousel)
  - [4 Thumbnails](#4-thumbnails)
-     - [4.1 Thumbnail List](#41-thumbnail-list)
-     - [4.2 Thumbnail](#42-thumbnail)
-     - [4.3 Active Thumbnail](#43-active-thumbnail)
+     - [4.1 Thumbnail](#41-thumbnail)
  - [5 Progress Indicator](#5-progress-indicator)
 
 <br />
@@ -142,11 +140,11 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the media viewer to pass in slides of
 <br />
 
 ## 4 Thumbnails
-<img src="https://user-images.githubusercontent.com/3793636/68502495-1e626880-0226-11ea-829a-61328ec19e6e.png" width="700px" />
+<img src="https://user-images.githubusercontent.com/3793636/68596618-23f7c280-0461-11ea-8b7f-b09a4b7b667a.png" width="800px" />
 
 The Thumbnails <sup>[[4](#4-thumbnails)]</sup> passes in an array of Thumbnail <sup>[[4](#4-thumbnails)]</sup> components to the Carousel <sup>[[f2](#f2)]</sup>. Each button should have an event attached that will change the state of the Thumbnail <sup>[[4](#4-thumbnails)]</sup>, and the content within the Viewer <sup>[[2](#2-viewer)]</sup>. There must be two or more buttons present to render. Based on interactions with the Carousel <sup>[[f2](#f2)]</sup> the state of the Thumbnails <sup>[[4](#4-thumbnails)]</sup> will change.
 
-> 👻 4.1 Thumbnail List is hiding for now. Moved content to Carousel <sup>[[3](#3-carousel)]</sup> specs above.
+> 👻 Legacy 4.1 Thumbnail List is hiding for now. Moved content to Carousel <sup>[[3](#3-carousel)]</sup> specs above.
 <!-- #### 4.1 Thumbnail List
 The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnails <sup>[[4.2](#42-thumbnail)]</sup>, and Active Thumbnails <sup>[[4.3](#43-active-thumbnail)]</sup>
 
@@ -175,7 +173,7 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 |:--- |:---------- |:--------------------------- |
 | 4.2 | `onClick`  | Changes the Viewer <sup>[[2](#2-viewer)]</sup> content<br /> |
 
-> 👻 4.2 `onClick` Changes Thumbnail <sup>[[4.2](#42-thumbnail)]</sup> to an Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> is moving to Carousel <sup>[[f2](#f2)]</sup> work.
+> 👻 Legacy 4.2 `onClick` Changes Thumbnail <sup>[[4.2](#42-thumbnail)]</sup> to an Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> is moving to Carousel <sup>[[f2](#f2)]</sup> work.
 
 ##### React / Data Example
 
@@ -187,7 +185,7 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 />
 ```
 
-> 👻4.3 Active Thumbnail is hiding for now. Moving to Carousel <sup>[[f2](#f2)]</sup> work.
+> 👻 4.3 Active Thumbnail is hiding for now. Moving to Carousel <sup>[[f2](#f2)]</sup> work.
 <!-- #### 4.3 Active Thumbnail
 >
 >> 🚨The Active Thumbnail <sup>[[4.3](#43-active-thumbnail)]</sup> is mostly, if not all of it should be included within the Carousel <sup>[[f2](#f2)]</sup> work. We shouldn't even need to pass in any type of events (e.g. `onClick`)
