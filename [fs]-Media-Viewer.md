@@ -55,9 +55,43 @@ The Media Viewer opens up a piece/series of content over the current page for a 
 
 ##### Events
 
-| key | event      | description                     |
-|:--- |:---------- |:------------------------------- |
-| 0   | `onOpen`     | Sets the Media Viewer's initial state. Start with the first piece of media unless otherwise specified. |
+| event      | description                     |
+|:---------- |:------------------------------- |
+| `onOpen`     | Sets the Media Viewer's initial state. Start with the first piece of media unless otherwise specified. |
+
+##### Props
+
+|                       | data                   | type      | default        | description   |
+|:----------------------|:---------------------- |:--------- |:-------------- |:------------- |
+| <sup>(required)</sup> | `media`                | `Array`   | ''             |  |
+| <sup>(required)</sup> | `media[#]`             | `Object`  | ''             |  |
+| <sup>(required)</sup> | `media[#].src`         | `String`  | ''             |  |
+| <sup>(required)</sup> | `media[#].alt`         | `String`  | `media[#].title \|\| media[#].description`             |  |
+|                       | `media[#].type`        | `String`  | "image"        |  |
+|                       | `media[#].active`      | `Boolean` | `false`        | Sets the active slide. |
+|                       | `media[#].srcThumb`    | `String`  | `media[#].src` |  |
+|                       | `media[#].title`       | `String`  | ''             |  |
+|                       | `media[#].description` | `String`  | ''             |  |
+
+##### React / Data example
+
+```jsx
+<MediaViewer
+  media=[{
+    type: 'image',
+    active: true, // optional – defaults to false
+    src: 'https://www...',
+    srcThumb: 'https://www...', // optional – defaults to src if doesn't exist
+    title: 'IBM LinuxONE III',
+    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec justo enim, placerat non ex ut, efficitur dapibus nisi.'
+  },
+  {...},
+  {...},
+  {...},
+  {...},
+  {...}]
+/>
+```
 
 <br />
 
