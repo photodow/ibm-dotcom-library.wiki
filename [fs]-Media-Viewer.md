@@ -129,7 +129,7 @@ The Expressive Modal <sup>[[f1](#f1)]</sup> wraps the Media Viewer's content to 
 ##### Example visual with 1 media object
 <img src="https://user-images.githubusercontent.com/3793636/68614089-d17ccd00-0485-11ea-8096-58567c52a19f.png" width="50%" />
 
-> 👀 See logic for Carousel <sup>[[3](3-carousel)]</sup> returning `null`
+> 👀 **See logic for Carousel <sup>[[3](3-carousel)]</sup> returning `null`**
 
 ### 2.1 Viewer Media
 
@@ -196,7 +196,7 @@ The Carousel <sup>[[f2](#f2)]</sup> allows the Media Viewer to pass in slides of
 ##### Example visual with 1 media object
 <img src="https://user-images.githubusercontent.com/3793636/68614089-d17ccd00-0485-11ea-8096-58567c52a19f.png" width="50%" />
 
-> 👀 See logic for Viewer <sup>[[2](2-viewer)]</sup> layout change
+> 👀 **See logic for Viewer <sup>[[2](2-viewer)]</sup> layout change**
 
 ##### Events
 
