@@ -156,16 +156,16 @@ The Thumbnail List <sup>[[4.1](#41-thumbnail-list)]</sup> includes both Thumbnai
 
 > ❓Should the Thumbnails <sup>[[4](#4-thumbnails)]</sup> lazy load its content? Should this be considered for the Carousel <sup>[[f2](#f2)]</sup> work? -->
 
-#### 4.2 Thumbnail
+#### 4.1 Thumbnail
 
 ##### States
 | key | visual | state    | description |
 |:--------- |:--------- |:-------- |:----------- |
-| 4.2 | <img src="https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png" width="130px" /> | default    | This is the default state of the Thumbnail <sup>[[4.2](#42-thumbnail)]</sup> |
-| 4.2 | | `:hover`   |  |
-| 4.2 | | `:focus`   |  |
-| 4.2 | | `:active`  |  |
-| 4.2 | | `:visited` |  |
+| 4.1 | <img src="https://user-images.githubusercontent.com/3793636/68481617-4e494600-01fd-11ea-9fd2-048b4f79a0fb.png" width="130px" /> | default    | This is the default state of the Thumbnail <sup>[[4.1](#41-thumbnail)]</sup> |
+| 4.1 | | `:hover`   |  |
+| 4.1 | | `:focus`   |  |
+| 4.1 | | `:active`  |  |
+| 4.1 | | `:visited` |  |
 
 ##### Events
 
